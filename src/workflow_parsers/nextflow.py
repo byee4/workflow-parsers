@@ -160,7 +160,7 @@ class _Nextflow:
                 if output == "versions" or alias not in outs:
                     continue
                 emitted = outs[alias]  # an output name we didn't find stands for all of them
-                found |= emitted.get(output) or set().union(*emitted.values())
+                found |= emitted[output] if output in emitted else set().union(*emitted.values())
             for word in set(re.findall(r"\b[a-z_]\w*\b", expr)) & set(variables):
                 found |= variables[word]
             return found
@@ -234,7 +234,7 @@ def _statements(main: str, names: dict[str, tuple[str, str, str]]):
     for match in re.finditer(r"\b(\w+)\s*\(", main):
         if match.group(1) in names and not main[:match.start()].rstrip().endswith("."):
             events.append((match.start(), "call", (match.group(1), _parened(main, match.end()))))
-    for match in re.finditer(r"(?m)^\s*(\w+)\s*=(?!=)\s*", main):
+    for match in re.finditer(r"(?m)^\s*(?:def\s+)?(\w+)\s*=(?!=)\s*", main):
         events.append((match.start(), "assign", (match.group(1), _statement_text(main, match.end()))))
     for match in re.finditer(r"\.set\s*\{\s*(\w+)\s*\}", main):
         line_start = main.rfind("\n", 0, match.start()) + 1
@@ -252,12 +252,13 @@ def _parened(text: str, start: int) -> str:
 
 
 def _statement_text(text: str, start: int) -> str:
-    """From `start` to the end of the line, plus following lines while brackets are open."""
+    """From `start` to the end of the line, plus following lines while brackets are open or the
+    next line carries the statement on: a chained call (`.map`) or a ternary branch (`?`, `:`)."""
     depth, end = 0, start
     while end < len(text):
         char = text[end]
         depth += {"(": 1, "[": 1, "{": 1, ")": -1, "]": -1, "}": -1}.get(char, 0)
-        if char == "\n" and depth <= 0:
+        if char == "\n" and depth <= 0 and not text[end:].lstrip().startswith((".", "?", ":")):
             break
         end += 1
     return text[start:end]
