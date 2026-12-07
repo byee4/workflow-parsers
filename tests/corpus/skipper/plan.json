@@ -2611,7 +2611,7 @@
    "name": "r-abind",
    "source_url": "",
    "title": "",
-   "version": "v1.4_8",
+   "version": "v1.4.8",
    "version_source_url": ""
   },
   {
@@ -2656,7 +2656,7 @@
    "name": "r-base64enc",
    "source_url": "",
    "title": "",
-   "version": "v0.1_3",
+   "version": "v0.1.3",
    "version_source_url": ""
   },
   {
@@ -2665,7 +2665,7 @@
    "name": "r-bh",
    "source_url": "",
    "title": "",
-   "version": "v1.87.0_1",
+   "version": "v1.87.0.1",
    "version_source_url": ""
   },
   {
@@ -2683,7 +2683,7 @@
    "name": "r-bit64",
    "source_url": "",
    "title": "",
-   "version": "v4.6.0_1",
+   "version": "v4.6.0.1",
    "version_source_url": ""
   },
   {
@@ -2692,7 +2692,7 @@
    "name": "r-bitops",
    "source_url": "",
    "title": "",
-   "version": "v1.0_9",
+   "version": "v1.0.9",
    "version_source_url": ""
   },
   {
@@ -2710,7 +2710,7 @@
    "name": "r-boot",
    "source_url": "",
    "title": "",
-   "version": "v1.3_32",
+   "version": "v1.3.32",
    "version_source_url": ""
   },
   {
@@ -2764,7 +2764,7 @@
    "name": "r-class",
    "source_url": "",
    "title": "",
-   "version": "v7.3_23",
+   "version": "v7.3.23",
    "version_source_url": ""
   },
   {
@@ -2791,7 +2791,7 @@
    "name": "r-codetools",
    "source_url": "",
    "title": "",
-   "version": "v0.2_20",
+   "version": "v0.2.20",
    "version_source_url": ""
   },
   {
@@ -2800,7 +2800,7 @@
    "name": "r-colorspace",
    "source_url": "",
    "title": "",
-   "version": "v2.1_2",
+   "version": "v2.1.2",
    "version_source_url": ""
   },
   {
@@ -2917,7 +2917,7 @@
    "name": "r-e1071",
    "source_url": "",
    "title": "",
-   "version": "v1.7_16",
+   "version": "v1.7.16",
    "version_source_url": ""
   },
   {
@@ -2953,7 +2953,7 @@
    "name": "r-expm",
    "source_url": "",
    "title": "",
-   "version": "v1.0_0",
+   "version": "v1.0.0",
    "version_source_url": ""
   },
   {
@@ -2989,7 +2989,7 @@
    "name": "r-fastmatch",
    "source_url": "",
    "title": "",
-   "version": "v1.1_6",
+   "version": "v1.1.6",
    "version_source_url": ""
   },
   {
@@ -3268,7 +3268,7 @@
    "name": "r-lattice",
    "source_url": "",
    "title": "",
-   "version": "v0.22_7",
+   "version": "v0.22.7",
    "version_source_url": ""
   },
   {
@@ -3313,7 +3313,7 @@
    "name": "r-mass",
    "source_url": "",
    "title": "",
-   "version": "v7.3_65",
+   "version": "v7.3.65",
    "version_source_url": ""
   },
   {
@@ -3322,7 +3322,7 @@
    "name": "r-matrix",
    "source_url": "",
    "title": "",
-   "version": "v1.7_4",
+   "version": "v1.7.4",
    "version_source_url": ""
   },
   {
@@ -3376,7 +3376,7 @@
    "name": "r-mvtnorm",
    "source_url": "",
    "title": "",
-   "version": "v1.3_3",
+   "version": "v1.3.3",
    "version_source_url": ""
   },
   {
@@ -3439,7 +3439,7 @@
    "name": "r-proxy",
    "source_url": "",
    "title": "",
-   "version": "v0.4_27",
+   "version": "v0.4.27",
    "version_source_url": ""
   },
   {
@@ -3493,7 +3493,7 @@
    "name": "r-rcolorbrewer",
    "source_url": "",
    "title": "",
-   "version": "v1.1_3",
+   "version": "v1.1.3",
    "version_source_url": ""
   },
   {
@@ -3511,7 +3511,7 @@
    "name": "r-rcurl",
    "source_url": "",
    "title": "",
-   "version": "v1.98_1.17",
+   "version": "v1.98.1.17",
    "version_source_url": ""
   },
   {
@@ -3664,7 +3664,7 @@
    "name": "r-selectr",
    "source_url": "",
    "title": "",
-   "version": "v0.4_2",
+   "version": "v0.4.2",
    "version_source_url": ""
   },
   {
@@ -3673,7 +3673,7 @@
    "name": "r-snow",
    "source_url": "",
    "title": "",
-   "version": "v0.4_4",
+   "version": "v0.4.4",
    "version_source_url": ""
   },
   {
@@ -3799,7 +3799,7 @@
    "name": "r-uuid",
    "source_url": "",
    "title": "",
-   "version": "v1.2_1",
+   "version": "v1.2.1",
    "version_source_url": ""
   },
   {
@@ -3817,7 +3817,7 @@
    "name": "r-vgam",
    "source_url": "",
    "title": "",
-   "version": "v1.1_13",
+   "version": "v1.1.13",
    "version_source_url": ""
   },
   {
@@ -3871,7 +3871,7 @@
    "name": "r-xml",
    "source_url": "",
    "title": "",
-   "version": "v3.99_0.17",
+   "version": "v3.99.0.17",
    "version_source_url": ""
   },
   {
@@ -4690,7 +4690,7 @@
    "name": "donfig",
    "source_url": "",
    "title": "",
-   "version": "v0.8.1.post1",
+   "version": "v0.8.1post1",
    "version_source_url": ""
   },
   {
@@ -5275,7 +5275,7 @@
    "name": "python-dateutil",
    "source_url": "",
    "title": "",
-   "version": "v2.9.0.post0",
+   "version": "v2.9.0post0",
    "version_source_url": ""
   },
   {
@@ -5599,7 +5599,7 @@
    "name": "umap-learn",
    "source_url": "",
    "title": "",
-   "version": "v0.5.9.post2",
+   "version": "v0.5.9post2",
    "version_source_url": ""
   },
   {
