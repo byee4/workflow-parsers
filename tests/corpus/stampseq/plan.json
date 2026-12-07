@@ -1,0 +1,1393 @@
+{
+ "container_image": "",
+ "description": "",
+ "engine": "nextflow",
+ "entrypoint": "main.nf",
+ "git_commit": "",
+ "graph": {
+  "edges": [
+   [
+    "modules/local/fastp/main.nf::FASTP",
+    "modules/local/star_align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/star_align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS"
+   ],
+   [
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "modules/local/merge_counts/main.nf::MERGE_COUNTS"
+   ],
+   [
+    "modules/local/fastp/main.nf::FASTP",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/nf-core/fastqc/main.nf::FASTQC",
+    "modules/local/marine_bulk/main.nf::MARINE_BULK"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK"
+   ],
+   [
+    "modules/local/prepare_dbsnp/main.nf::PREPARE_DBSNP",
+    "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK"
+   ],
+   [
+    "modules/local/normalize_edits_bulk/main.nf::NORMALIZE_EDITS_BULK",
+    "modules/local/merge_normalized_bulk/main.nf::MERGE_NORMALIZED_BULK"
+   ],
+   [
+    "modules/local/normalize_edits_bulk/main.nf::NORMALIZE_EDITS_BULK",
+    "modules/local/metaplotr_bulk/main.nf::METAPLOTR_BULK"
+   ],
+   [
+    "modules/local/fastp/main.nf::FASTP",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/prepare_dbsnp/main.nf::PREPARE_DBSNP",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/samtools_faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/nf-core/fastqc/main.nf::FASTQC",
+    "modules/local/sailor/main.nf::SAILOR"
+   ],
+   [
+    "modules/local/fastp/main.nf::FASTP",
+    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
+   ],
+   [
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
+   ],
+   [
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
+   ],
+   [
+    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
+   ],
+   [
+    "modules/nf-core/fastqc/main.nf::FASTQC",
+    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
+   ],
+   [
+    "modules/local/fastp/main.nf::FASTP",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/nf-core/fastqc/main.nf::FASTQC",
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
+   ],
+   [
+    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR",
+    "modules/local/merge_normalized_sailor/main.nf::MERGE_NORMALIZED_SAILOR"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/flare_generate_regions/main.nf::FLARE_GENERATE_REGIONS"
+   ],
+   [
+    "modules/local/flare_generate_regions/main.nf::FLARE_GENERATE_REGIONS",
+    "modules/local/flare/main.nf::FLARE"
+   ],
+   [
+    "modules/local/samtools_faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/local/flare/main.nf::FLARE"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/marine_sc/main.nf::MARINE_SC"
+   ],
+   [
+    "modules/local/marine_sc/main.nf::MARINE_SC",
+    "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC"
+   ],
+   [
+    "modules/local/prepare_dbsnp/main.nf::PREPARE_DBSNP",
+    "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC"
+   ],
+   [
+    "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/normalize_edits_sc/main.nf::NORMALIZE_EDITS_SC"
+   ],
+   [
+    "modules/local/cellranger/main.nf::CELLRANGER",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/local/fastp/main.nf::FASTP",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/nf-core/fastqc/main.nf::FASTQC",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ]
+  ],
+  "nodes": [
+   {
+    "file": "modules/local/samtools_faidx/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+    "id": "modules/local/samtools_faidx/main.nf::SAMTOOLS_FAIDX",
+    "kind": "process",
+    "line": 1,
+    "name": "SAMTOOLS_FAIDX",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ",
+      "file": "workflows/stampseq.nf",
+      "line": 81,
+      "text": "SAMTOOLS_FAIDX(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/gunzip/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+    "id": "modules/local/gunzip/main.nf::GUNZIP",
+    "kind": "process",
+    "line": 3,
+    "name": "GUNZIP",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ",
+      "file": "workflows/stampseq.nf",
+      "line": 98,
+      "text": "GUNZIP_GTF(...)"
+     },
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ",
+      "file": "workflows/stampseq.nf",
+      "line": 109,
+      "text": "GUNZIP_GENE_BED(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/prepare_dbsnp/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+    "id": "modules/local/prepare_dbsnp/main.nf::PREPARE_DBSNP",
+    "kind": "process",
+    "line": 7,
+    "name": "PREPARE_DBSNP",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ",
+      "file": "workflows/stampseq.nf",
+      "line": 122,
+      "text": "PREPARE_DBSNP(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/nf-core/fastqc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+    "id": "modules/nf-core/fastqc/main.nf::FASTQC",
+    "kind": "process",
+    "line": 1,
+    "name": "FASTQC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+      "file": "subworkflows/local/bulk_preprocess/main.nf",
+      "line": 43,
+      "text": "FASTQC(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/fastp/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+    "id": "modules/local/fastp/main.nf::FASTP",
+    "kind": "process",
+    "line": 1,
+    "name": "FASTP",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+      "file": "subworkflows/local/bulk_preprocess/main.nf",
+      "line": 47,
+      "text": "FASTP(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/star_align/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+    "id": "modules/local/star_align/main.nf::STAR_ALIGN",
+    "kind": "process",
+    "line": 1,
+    "name": "STAR_ALIGN",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+      "file": "subworkflows/local/bulk_preprocess/main.nf",
+      "line": 51,
+      "text": "STAR_ALIGN(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/infer_strandedness/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+    "id": "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "kind": "process",
+    "line": 4,
+    "name": "INFER_STRANDEDNESS",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+      "file": "subworkflows/local/bulk_preprocess/main.nf",
+      "line": 78,
+      "text": "INFER_STRANDEDNESS(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/featurecounts/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+    "id": "modules/local/featurecounts/main.nf::FEATURECOUNTS",
+    "kind": "process",
+    "line": 6,
+    "name": "FEATURECOUNTS",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+      "file": "subworkflows/local/bulk_preprocess/main.nf",
+      "line": 103,
+      "text": "FEATURECOUNTS(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/merge_counts/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+    "id": "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "kind": "process",
+    "line": 3,
+    "name": "MERGE_COUNTS",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+      "file": "subworkflows/local/bulk_preprocess/main.nf",
+      "line": 108,
+      "text": "MERGE_COUNTS(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/marine_bulk/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+    "id": "modules/local/marine_bulk/main.nf::MARINE_BULK",
+    "kind": "process",
+    "line": 8,
+    "name": "MARINE_BULK",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+      "file": "subworkflows/local/bulk_marine/main.nf",
+      "line": 32,
+      "text": "MARINE_BULK(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/filter_edits_bulk/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+    "id": "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK",
+    "kind": "process",
+    "line": 4,
+    "name": "FILTER_EDITS_BULK",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+      "file": "subworkflows/local/bulk_marine/main.nf",
+      "line": 40,
+      "text": "FILTER_EDITS_BULK(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/normalize_edits_bulk/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+    "id": "modules/local/normalize_edits_bulk/main.nf::NORMALIZE_EDITS_BULK",
+    "kind": "process",
+    "line": 4,
+    "name": "NORMALIZE_EDITS_BULK",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+      "file": "subworkflows/local/bulk_marine/main.nf",
+      "line": 49,
+      "text": "NORMALIZE_EDITS_BULK(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/merge_normalized_bulk/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+    "id": "modules/local/merge_normalized_bulk/main.nf::MERGE_NORMALIZED_BULK",
+    "kind": "process",
+    "line": 4,
+    "name": "MERGE_NORMALIZED_BULK",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+      "file": "subworkflows/local/bulk_marine/main.nf",
+      "line": 53,
+      "text": "MERGE_NORMALIZED_BULK(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/metaplotr_bulk/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+    "id": "modules/local/metaplotr_bulk/main.nf::METAPLOTR_BULK",
+    "kind": "process",
+    "line": 4,
+    "name": "METAPLOTR_BULK",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+      "file": "subworkflows/local/bulk_marine/main.nf",
+      "line": 57,
+      "text": "METAPLOTR_BULK(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/sailor/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+    "id": "modules/local/sailor/main.nf::SAILOR",
+    "kind": "process",
+    "line": 5,
+    "name": "SAILOR",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+      "file": "subworkflows/local/bulk_sailor/main.nf",
+      "line": 4,
+      "text": "SAILOR(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/metaplotr_sailor/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+    "id": "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR",
+    "kind": "process",
+    "line": 4,
+    "name": "METAPLOTR_SAILOR",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+      "file": "subworkflows/local/bulk_sailor/main.nf",
+      "line": 4,
+      "text": "METAPLOTR_SAILOR(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/normalize_edits_sailor/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+    "id": "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR",
+    "kind": "process",
+    "line": 4,
+    "name": "NORMALIZE_EDITS_SAILOR",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+      "file": "subworkflows/local/bulk_sailor/main.nf",
+      "line": 101,
+      "text": "NORMALIZE_EDITS_SAILOR(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/merge_normalized_sailor/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+    "id": "modules/local/merge_normalized_sailor/main.nf::MERGE_NORMALIZED_SAILOR",
+    "kind": "process",
+    "line": 9,
+    "name": "MERGE_NORMALIZED_SAILOR",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+      "file": "subworkflows/local/bulk_sailor/main.nf",
+      "line": 106,
+      "text": "MERGE_NORMALIZED_SAILOR(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/flare_generate_regions/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+    "id": "modules/local/flare_generate_regions/main.nf::FLARE_GENERATE_REGIONS",
+    "kind": "process",
+    "line": 9,
+    "name": "FLARE_GENERATE_REGIONS",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ",
+      "file": "workflows/stampseq.nf",
+      "line": 251,
+      "text": "FLARE_GENERATE_REGIONS(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/flare/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_FLARE",
+    "id": "modules/local/flare/main.nf::FLARE",
+    "kind": "process",
+    "line": 10,
+    "name": "FLARE",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_FLARE",
+      "file": "subworkflows/local/bulk_flare/main.nf",
+      "line": 4,
+      "text": "FLARE(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/cellranger/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+    "id": "modules/local/cellranger/main.nf::CELLRANGER",
+    "kind": "process",
+    "line": 10,
+    "name": "CELLRANGER",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+      "file": "subworkflows/local/sc_marine/main.nf",
+      "line": 51,
+      "text": "CELLRANGER(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/marine_sc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+    "id": "modules/local/marine_sc/main.nf::MARINE_SC",
+    "kind": "process",
+    "line": 5,
+    "name": "MARINE_SC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+      "file": "subworkflows/local/sc_marine/main.nf",
+      "line": 12,
+      "text": "MARINE_SC(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/filter_edits_sc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+    "id": "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC",
+    "kind": "process",
+    "line": 4,
+    "name": "FILTER_EDITS_SC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+      "file": "subworkflows/local/sc_marine/main.nf",
+      "line": 91,
+      "text": "FILTER_EDITS_SC(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/site_depth_sc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+    "id": "modules/local/site_depth_sc/main.nf::SITE_DEPTH_SC",
+    "kind": "process",
+    "line": 13,
+    "name": "SITE_DEPTH_SC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+      "file": "subworkflows/local/sc_marine/main.nf",
+      "line": 121,
+      "text": "SITE_DEPTH_SC(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/filter_site_frac_sc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+    "id": "modules/local/filter_site_frac_sc/main.nf::FILTER_SITE_FRAC_SC",
+    "kind": "process",
+    "line": 5,
+    "name": "FILTER_SITE_FRAC_SC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+      "file": "subworkflows/local/sc_marine/main.nf",
+      "line": 132,
+      "text": "FILTER_SITE_FRAC_SC(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/local/normalize_edits_sc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+    "id": "modules/local/normalize_edits_sc/main.nf::NORMALIZE_EDITS_SC",
+    "kind": "process",
+    "line": 5,
+    "name": "NORMALIZE_EDITS_SC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+      "file": "subworkflows/local/sc_marine/main.nf",
+      "line": 12,
+      "text": "NORMALIZE_EDITS_SC(...)"
+     }
+    ]
+   },
+   {
+    "file": "modules/nf-core/multiqc/main.nf",
+    "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+    "id": "modules/nf-core/multiqc/main.nf::MULTIQC",
+    "kind": "process",
+    "line": 1,
+    "name": "MULTIQC",
+    "used": [
+     {
+      "context": "NFCORE_STAMPSEQ > STAMPSEQ",
+      "file": "workflows/stampseq.nf",
+      "line": 334,
+      "text": "MULTIQC(...)"
+     }
+    ]
+   }
+  ]
+ },
+ "name": "",
+ "preferred_assay_titles": [],
+ "repository_url": "",
+ "skipped": [
+  "conda-forge::python>=3.8 in process FILTER_EDITS_SC: version not pinned exactly; not added.",
+  "conda-forge::pandas>=2.0 in process FILTER_EDITS_SC: version not pinned exactly; not added.",
+  "bioconda::pybedtools>=0.9 in process FILTER_EDITS_SC: version not pinned exactly; not added.",
+  "conda-forge::matplotlib-base>=3.7 in process FILTER_EDITS_SC: version not pinned exactly; not added.",
+  "conda-forge::python>=3.8 in process FILTER_SITE_FRAC_SC: version not pinned exactly; not added.",
+  "conda-forge::pandas>=2.0 in process FILTER_SITE_FRAC_SC: version not pinned exactly; not added.",
+  "conda-forge::matplotlib-base>=3.7 in process FILTER_SITE_FRAC_SC: version not pinned exactly; not added.",
+  "conda-forge::python>=3.8 in process FLARE: version not pinned exactly; not added.",
+  "conda-forge::python>=3.8 in process METAPLOTR_SAILOR: version not pinned exactly; not added.",
+  "conda-forge::pandas>=2.0 in process METAPLOTR_SAILOR: version not pinned exactly; not added.",
+  "conda-forge::python>=3.8 in process NORMALIZE_EDITS_SC: version not pinned exactly; not added.",
+  "conda-forge::pandas>=2.0 in process NORMALIZE_EDITS_SC: version not pinned exactly; not added.",
+  "conda-forge::scanpy>=1.9 in process NORMALIZE_EDITS_SC: version not pinned exactly; not added.",
+  "conda-forge::python>=3.8 in process SAILOR: version not pinned exactly; not added.",
+  "bioconda::samtools in process SAMTOOLS_FAIDX: version not pinned exactly; not added.",
+  "bioconda::star in process STAR_ALIGN: version not pinned exactly; not added.",
+  "bioconda::samtools in process STAR_ALIGN: version not pinned exactly; not added."
+ ],
+ "software": [
+  {
+   "description": "",
+   "key": "cellranger",
+   "name": "cellranger",
+   "source_url": "",
+   "title": "",
+   "version": "v9.0.1",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "fastp",
+   "name": "fastp",
+   "source_url": "https://anaconda.org/bioconda/fastp",
+   "title": "",
+   "version": "v1.3.4",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "subread",
+   "name": "subread",
+   "source_url": "https://anaconda.org/bioconda/subread",
+   "title": "",
+   "version": "v2.1.1",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "python",
+   "name": "python",
+   "source_url": "https://anaconda.org/conda-forge/python",
+   "title": "",
+   "version": "v3.8",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "pandas",
+   "name": "pandas",
+   "source_url": "https://anaconda.org/conda-forge/pandas",
+   "title": "",
+   "version": "v2.0",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "pybedtools",
+   "name": "pybedtools",
+   "source_url": "https://anaconda.org/bioconda/pybedtools",
+   "title": "",
+   "version": "v0.9",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "matplotlib-base",
+   "name": "matplotlib-base",
+   "source_url": "https://anaconda.org/conda-forge/matplotlib-base",
+   "title": "",
+   "version": "v3.7",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "ribostamp_utils",
+   "name": "ribostamp_utils",
+   "source_url": "",
+   "title": "",
+   "version": "v1.0.0",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "snakemake-minimal",
+   "name": "snakemake-minimal",
+   "source_url": "https://anaconda.org/bioconda/snakemake-minimal",
+   "title": "",
+   "version": "v9.13.4",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "editc",
+   "name": "editc",
+   "source_url": "",
+   "title": "",
+   "version": "v2",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "gzip",
+   "name": "gzip",
+   "source_url": "https://anaconda.org/conda-forge/gzip",
+   "title": "",
+   "version": "v1.11",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "rseqc",
+   "name": "rseqc",
+   "source_url": "https://anaconda.org/bioconda/rseqc",
+   "title": "",
+   "version": "v5.0.4",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "marine",
+   "name": "marine",
+   "source_url": "",
+   "title": "",
+   "version": "v1.0.2",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "coreutils",
+   "name": "coreutils",
+   "source_url": "https://anaconda.org/conda-forge/coreutils",
+   "title": "",
+   "version": "v9.1",
+   "version_source_url": ""
+  },
+  {
+   "description": "",
+   "key": "samtools_star",
+   "name": "samtools_star",
+   "source_url": "",
+   "title": "",
+   "version": "v3d56ec4ef8fcee61",
+   "version_source_url": ""
+  },
+  {
+   "description": "FastQC gives general quality metrics about your reads. It provides information about the quality score distribution across your reads, the per base sequence content (%A/C/G/T). You get information about adapter contamination and other overrepresented sequences.",
+   "key": "fastqc",
+   "name": "fastqc",
+   "read": {
+    "description": "modules/nf-core/fastqc/meta.yml",
+    "source_url": "modules/nf-core/fastqc/meta.yml"
+   },
+   "source_url": "https://www.bioinformatics.babraham.ac.uk/projects/fastqc/",
+   "title": "",
+   "version": "v0.12.1",
+   "version_source_url": ""
+  },
+  {
+   "description": "MultiQC searches a given directory for analysis logs and compiles a HTML report. It's a general use tool, perfect for summarising the output from numerous bioinformatics tools.",
+   "key": "multiqc",
+   "name": "multiqc",
+   "read": {
+    "description": "modules/nf-core/multiqc/meta.yml",
+    "source_url": "modules/nf-core/multiqc/meta.yml"
+   },
+   "source_url": "https://multiqc.info/",
+   "title": "",
+   "version": "v1.35",
+   "version_source_url": ""
+  }
+ ],
+ "source": "nextflow code",
+ "source_url": "",
+ "steps": [
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/cellranger/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+   "input_content_types": [],
+   "label": "cellranger-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "CELLRANGER",
+   "software": [
+    "cellranger"
+   ],
+   "title": "CELLRANGER step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/fastp/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+   "input_content_types": [],
+   "label": "fastp-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "FASTP",
+   "software": [
+    "fastp"
+   ],
+   "title": "FASTP step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/featurecounts/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+   "input_content_types": [],
+   "label": "featurecounts-step",
+   "output_content_types": [],
+   "parents": [
+    "gunzip-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_preprocess/main.nf: FEATURECOUNTS(...)"
+   },
+   "rule": "FEATURECOUNTS",
+   "software": [
+    "subread"
+   ],
+   "title": "FEATURECOUNTS step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/filter_edits_bulk/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+   "input_content_types": [],
+   "label": "filter-edits-bulk-step",
+   "output_content_types": [],
+   "parents": [
+    "gunzip-step",
+    "prepare-dbsnp-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_marine/main.nf: FILTER_EDITS_BULK(...)"
+   },
+   "rule": "FILTER_EDITS_BULK",
+   "software": [
+    "python",
+    "pandas",
+    "pybedtools",
+    "matplotlib-base",
+    "ribostamp_utils"
+   ],
+   "title": "FILTER EDITS BULK step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/filter_edits_sc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+   "input_content_types": [],
+   "label": "filter-edits-sc-step",
+   "output_content_types": [],
+   "parents": [
+    "marine-sc-step",
+    "prepare-dbsnp-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/sc_marine/main.nf: FILTER_EDITS_SC(...)"
+   },
+   "rule": "FILTER_EDITS_SC",
+   "software": [
+    "ribostamp_utils"
+   ],
+   "title": "FILTER EDITS SC step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/filter_site_frac_sc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+   "input_content_types": [],
+   "label": "filter-site-frac-sc-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "FILTER_SITE_FRAC_SC",
+   "software": [
+    "ribostamp_utils"
+   ],
+   "title": "FILTER SITE FRAC SC step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/flare/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_FLARE",
+   "input_content_types": [],
+   "label": "flare-step",
+   "output_content_types": [],
+   "parents": [
+    "flare-generate-regions-step",
+    "samtools-faidx-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_flare/main.nf: FLARE(...)"
+   },
+   "rule": "FLARE",
+   "software": [
+    "snakemake-minimal"
+   ],
+   "title": "FLARE step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/flare_generate_regions/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+   "input_content_types": [],
+   "label": "flare-generate-regions-step",
+   "output_content_types": [],
+   "parents": [
+    "gunzip-step"
+   ],
+   "read": {
+    "parents": "workflows/stampseq.nf: FLARE_GENERATE_REGIONS(...)"
+   },
+   "rule": "FLARE_GENERATE_REGIONS",
+   "software": [
+    "editc"
+   ],
+   "title": "FLARE GENERATE REGIONS step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/gunzip/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+   "input_content_types": [],
+   "label": "gunzip-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "GUNZIP",
+   "software": [
+    "gzip"
+   ],
+   "title": "GUNZIP step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/infer_strandedness/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+   "input_content_types": [],
+   "label": "infer-strandedness-step",
+   "output_content_types": [],
+   "parents": [
+    "gunzip-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_preprocess/main.nf: INFER_STRANDEDNESS(...)"
+   },
+   "rule": "INFER_STRANDEDNESS",
+   "software": [
+    "rseqc"
+   ],
+   "title": "INFER STRANDEDNESS step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/marine_bulk/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+   "input_content_types": [],
+   "label": "marine-bulk-step",
+   "output_content_types": [],
+   "parents": [
+    "fastp-step",
+    "fastqc-step",
+    "featurecounts-step",
+    "gunzip-step",
+    "infer-strandedness-step",
+    "merge-counts-step",
+    "star-align-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_marine/main.nf: MARINE_BULK(...)"
+   },
+   "rule": "MARINE_BULK",
+   "software": [
+    "marine"
+   ],
+   "title": "MARINE BULK step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/marine_sc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+   "input_content_types": [],
+   "label": "marine-sc-step",
+   "output_content_types": [],
+   "parents": [
+    "gunzip-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/sc_marine/main.nf: MARINE_SC(...)"
+   },
+   "rule": "MARINE_SC",
+   "software": [
+    "marine"
+   ],
+   "title": "MARINE SC step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/merge_counts/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+   "input_content_types": [],
+   "label": "merge-counts-step",
+   "output_content_types": [],
+   "parents": [
+    "featurecounts-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_preprocess/main.nf: MERGE_COUNTS(...)"
+   },
+   "rule": "MERGE_COUNTS",
+   "software": [
+    "python",
+    "pandas",
+    "ribostamp_utils"
+   ],
+   "title": "MERGE COUNTS step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/merge_normalized_bulk/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+   "input_content_types": [],
+   "label": "merge-normalized-bulk-step",
+   "output_content_types": [],
+   "parents": [
+    "normalize-edits-bulk-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_marine/main.nf: MERGE_NORMALIZED_BULK(...)"
+   },
+   "rule": "MERGE_NORMALIZED_BULK",
+   "software": [
+    "python",
+    "pandas",
+    "ribostamp_utils"
+   ],
+   "title": "MERGE NORMALIZED BULK step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/merge_normalized_sailor/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+   "input_content_types": [],
+   "label": "merge-normalized-sailor-step",
+   "output_content_types": [],
+   "parents": [
+    "normalize-edits-sailor-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_sailor/main.nf: MERGE_NORMALIZED_SAILOR(...)"
+   },
+   "rule": "MERGE_NORMALIZED_SAILOR",
+   "software": [
+    "python",
+    "pandas",
+    "ribostamp_utils"
+   ],
+   "title": "MERGE NORMALIZED SAILOR step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/metaplotr_bulk/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+   "input_content_types": [],
+   "label": "metaplotr-bulk-step",
+   "output_content_types": [],
+   "parents": [
+    "normalize-edits-bulk-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_marine/main.nf: METAPLOTR_BULK(...)"
+   },
+   "rule": "METAPLOTR_BULK",
+   "software": [
+    "python",
+    "pandas",
+    "ribostamp_utils"
+   ],
+   "title": "METAPLOTR BULK step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/metaplotr_sailor/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+   "input_content_types": [],
+   "label": "metaplotr-sailor-step",
+   "output_content_types": [],
+   "parents": [
+    "fastp-step",
+    "fastqc-step",
+    "featurecounts-step",
+    "infer-strandedness-step",
+    "merge-counts-step",
+    "star-align-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_sailor/main.nf: METAPLOTR_SAILOR(...)"
+   },
+   "rule": "METAPLOTR_SAILOR",
+   "software": [
+    "ribostamp_utils"
+   ],
+   "title": "METAPLOTR SAILOR step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/normalize_edits_bulk/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_MARINE",
+   "input_content_types": [],
+   "label": "normalize-edits-bulk-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "NORMALIZE_EDITS_BULK",
+   "software": [
+    "python",
+    "pandas",
+    "matplotlib-base",
+    "ribostamp_utils"
+   ],
+   "title": "NORMALIZE EDITS BULK step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/normalize_edits_sailor/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+   "input_content_types": [],
+   "label": "normalize-edits-sailor-step",
+   "output_content_types": [],
+   "parents": [
+    "fastp-step",
+    "fastqc-step",
+    "featurecounts-step",
+    "gunzip-step",
+    "infer-strandedness-step",
+    "merge-counts-step",
+    "star-align-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_sailor/main.nf: NORMALIZE_EDITS_SAILOR(...)"
+   },
+   "rule": "NORMALIZE_EDITS_SAILOR",
+   "software": [
+    "python",
+    "pandas",
+    "pybedtools",
+    "ribostamp_utils"
+   ],
+   "title": "NORMALIZE EDITS SAILOR step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/normalize_edits_sc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+   "input_content_types": [],
+   "label": "normalize-edits-sc-step",
+   "output_content_types": [],
+   "parents": [
+    "gunzip-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/sc_marine/main.nf: NORMALIZE_EDITS_SC(...)"
+   },
+   "rule": "NORMALIZE_EDITS_SC",
+   "software": [
+    "ribostamp_utils"
+   ],
+   "title": "NORMALIZE EDITS SC step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/prepare_dbsnp/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+   "input_content_types": [],
+   "label": "prepare-dbsnp-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "PREPARE_DBSNP",
+   "software": [
+    "coreutils",
+    "ribostamp_utils"
+   ],
+   "title": "PREPARE DBSNP step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/sailor/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_SAILOR",
+   "input_content_types": [],
+   "label": "sailor-step",
+   "output_content_types": [],
+   "parents": [
+    "fastp-step",
+    "fastqc-step",
+    "featurecounts-step",
+    "infer-strandedness-step",
+    "merge-counts-step",
+    "prepare-dbsnp-step",
+    "samtools-faidx-step",
+    "star-align-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_sailor/main.nf: SAILOR(...)"
+   },
+   "rule": "SAILOR",
+   "software": [
+    "snakemake-minimal"
+   ],
+   "title": "SAILOR step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/samtools_faidx/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+   "input_content_types": [],
+   "label": "samtools-faidx-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "SAMTOOLS_FAIDX",
+   "software": [
+    "samtools_star"
+   ],
+   "title": "SAMTOOLS FAIDX step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/site_depth_sc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > SC_MARINE",
+   "input_content_types": [],
+   "label": "site-depth-sc-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "SITE_DEPTH_SC",
+   "software": [
+    "marine"
+   ],
+   "title": "SITE DEPTH SC step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/local/star_align/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+   "input_content_types": [],
+   "label": "star-align-step",
+   "output_content_types": [],
+   "parents": [
+    "fastp-step",
+    "gunzip-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_preprocess/main.nf: STAR_ALIGN(...)"
+   },
+   "rule": "STAR_ALIGN",
+   "software": [
+    "samtools_star"
+   ],
+   "title": "STAR ALIGN step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/nf-core/fastqc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ > BULK_PREPROCESS",
+   "input_content_types": [],
+   "label": "fastqc-step",
+   "output_content_types": [],
+   "parents": [],
+   "rule": "FASTQC",
+   "software": [
+    "fastqc"
+   ],
+   "title": "FASTQC step"
+  },
+  {
+   "analysis_step_types": [],
+   "description": "",
+   "file": "modules/nf-core/multiqc/main.nf",
+   "group": "NFCORE_STAMPSEQ > STAMPSEQ",
+   "input_content_types": [],
+   "label": "multiqc-step",
+   "output_content_types": [],
+   "parents": [
+    "cellranger-step",
+    "fastp-step",
+    "fastqc-step",
+    "featurecounts-step",
+    "infer-strandedness-step",
+    "star-align-step"
+   ],
+   "read": {
+    "parents": "workflows/stampseq.nf: MULTIQC(...)"
+   },
+   "rule": "MULTIQC",
+   "software": [
+    "multiqc"
+   ],
+   "title": "MULTIQC step"
+  }
+ ],
+ "version": "",
+ "workflow_definition": ""
+}

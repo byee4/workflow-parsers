@@ -1,0 +1,39 @@
+lint:
+  actions_nf_test: false
+  container_configs: false
+  files_exist:
+    - conf/modules.config
+    - conf/containers_conda_lock_files_amd64.config
+    - conf/containers_conda_lock_files_arm64.config
+    - conf/containers_docker_amd64.config
+    - conf/containers_docker_arm64.config
+    - conf/containers_singularity_https_amd64.config
+    - conf/containers_singularity_https_arm64.config
+    - conf/containers_singularity_oras_amd64.config
+    - conf/containers_singularity_oras_arm64.config
+    - .github/workflows/linting_comment.yml
+  files_unchanged:
+    - assets/email_template.html
+    - assets/email_template.txt
+    - assets/nf-core-rnaseq_logo_light.png
+    - docs/images/nf-core-rnaseq_logo_dark.png
+    - .gitignore
+    - nf-test.config
+    - .github/workflows/branch.yml
+    - .github/workflows/linting.yml
+  modules_config: false
+  nextflow_config:
+    - config_defaults:
+        - params.ribo_database_manifest
+  nf_test_content: false
+nf_core_version: 4.2.2
+repository_type: pipeline
+template:
+  author: "Harshil Patel, Phil Ewels, Rickard Hammarén"
+  description: RNA sequencing analysis pipeline for gene/isoform quantification and extensive quality control.
+  force: false
+  is_nfcore: true
+  name: rnaseq
+  org: nf-core
+  outdir: .
+  version: 3.28.0
