@@ -19,20 +19,24 @@
     "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS"
    ],
    [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS"
+   ],
+   [
     "modules/local/gunzip/main.nf::GUNZIP",
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS"
+   ],
+   [
+    "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
+    "modules/local/featurecounts/main.nf::FEATURECOUNTS"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
     "modules/local/featurecounts/main.nf::FEATURECOUNTS"
    ],
    [
     "modules/local/featurecounts/main.nf::FEATURECOUNTS",
     "modules/local/merge_counts/main.nf::MERGE_COUNTS"
-   ],
-   [
-    "modules/local/fastp/main.nf::FASTP",
-    "modules/local/marine_bulk/main.nf::MARINE_BULK"
-   ],
-   [
-    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
-    "modules/local/marine_bulk/main.nf::MARINE_BULK"
    ],
    [
     "modules/local/gunzip/main.nf::GUNZIP",
@@ -43,15 +47,7 @@
     "modules/local/marine_bulk/main.nf::MARINE_BULK"
    ],
    [
-    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
-    "modules/local/marine_bulk/main.nf::MARINE_BULK"
-   ],
-   [
     "modules/local/star_align/main.nf::STAR_ALIGN",
-    "modules/local/marine_bulk/main.nf::MARINE_BULK"
-   ],
-   [
-    "modules/nf-core/fastqc/main.nf::FASTQC",
     "modules/local/marine_bulk/main.nf::MARINE_BULK"
    ],
    [
@@ -59,8 +55,20 @@
     "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK"
    ],
    [
+    "modules/local/marine_bulk/main.nf::MARINE_BULK",
+    "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK"
+   ],
+   [
     "modules/local/prepare_dbsnp/main.nf::PREPARE_DBSNP",
     "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK"
+   ],
+   [
+    "modules/local/filter_edits_bulk/main.nf::FILTER_EDITS_BULK",
+    "modules/local/normalize_edits_bulk/main.nf::NORMALIZE_EDITS_BULK"
+   ],
+   [
+    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "modules/local/normalize_edits_bulk/main.nf::NORMALIZE_EDITS_BULK"
    ],
    [
     "modules/local/normalize_edits_bulk/main.nf::NORMALIZE_EDITS_BULK",
@@ -71,19 +79,7 @@
     "modules/local/metaplotr_bulk/main.nf::METAPLOTR_BULK"
    ],
    [
-    "modules/local/fastp/main.nf::FASTP",
-    "modules/local/sailor/main.nf::SAILOR"
-   ],
-   [
-    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
-    "modules/local/sailor/main.nf::SAILOR"
-   ],
-   [
     "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
-    "modules/local/sailor/main.nf::SAILOR"
-   ],
-   [
-    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
     "modules/local/sailor/main.nf::SAILOR"
    ],
    [
@@ -99,40 +95,16 @@
     "modules/local/sailor/main.nf::SAILOR"
    ],
    [
-    "modules/nf-core/fastqc/main.nf::FASTQC",
-    "modules/local/sailor/main.nf::SAILOR"
-   ],
-   [
-    "modules/local/fastp/main.nf::FASTP",
-    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
-   ],
-   [
-    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
-    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
-   ],
-   [
     "modules/local/infer_strandedness/main.nf::INFER_STRANDEDNESS",
     "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
    ],
    [
-    "modules/local/merge_counts/main.nf::MERGE_COUNTS",
+    "modules/local/sailor/main.nf::SAILOR",
     "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
    ],
    [
     "modules/local/star_align/main.nf::STAR_ALIGN",
     "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
-   ],
-   [
-    "modules/nf-core/fastqc/main.nf::FASTQC",
-    "modules/local/metaplotr_sailor/main.nf::METAPLOTR_SAILOR"
-   ],
-   [
-    "modules/local/fastp/main.nf::FASTP",
-    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
-   ],
-   [
-    "modules/local/featurecounts/main.nf::FEATURECOUNTS",
-    "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
    ],
    [
     "modules/local/gunzip/main.nf::GUNZIP",
@@ -147,11 +119,11 @@
     "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
    ],
    [
-    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/sailor/main.nf::SAILOR",
     "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
    ],
    [
-    "modules/nf-core/fastqc/main.nf::FASTQC",
+    "modules/local/star_align/main.nf::STAR_ALIGN",
     "modules/local/normalize_edits_sailor/main.nf::NORMALIZE_EDITS_SAILOR"
    ],
    [
@@ -167,8 +139,20 @@
     "modules/local/flare/main.nf::FLARE"
    ],
    [
+    "modules/local/sailor/main.nf::SAILOR",
+    "modules/local/flare/main.nf::FLARE"
+   ],
+   [
     "modules/local/samtools_faidx/main.nf::SAMTOOLS_FAIDX",
     "modules/local/flare/main.nf::FLARE"
+   ],
+   [
+    "modules/local/star_align/main.nf::STAR_ALIGN",
+    "modules/local/flare/main.nf::FLARE"
+   ],
+   [
+    "modules/local/cellranger/main.nf::CELLRANGER",
+    "modules/local/marine_sc/main.nf::MARINE_SC"
    ],
    [
     "modules/local/gunzip/main.nf::GUNZIP",
@@ -181,6 +165,34 @@
    [
     "modules/local/prepare_dbsnp/main.nf::PREPARE_DBSNP",
     "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC"
+   ],
+   [
+    "modules/local/cellranger/main.nf::CELLRANGER",
+    "modules/local/site_depth_sc/main.nf::SITE_DEPTH_SC"
+   ],
+   [
+    "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC",
+    "modules/local/site_depth_sc/main.nf::SITE_DEPTH_SC"
+   ],
+   [
+    "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC",
+    "modules/local/filter_site_frac_sc/main.nf::FILTER_SITE_FRAC_SC"
+   ],
+   [
+    "modules/local/site_depth_sc/main.nf::SITE_DEPTH_SC",
+    "modules/local/filter_site_frac_sc/main.nf::FILTER_SITE_FRAC_SC"
+   ],
+   [
+    "modules/local/cellranger/main.nf::CELLRANGER",
+    "modules/local/normalize_edits_sc/main.nf::NORMALIZE_EDITS_SC"
+   ],
+   [
+    "modules/local/filter_edits_sc/main.nf::FILTER_EDITS_SC",
+    "modules/local/normalize_edits_sc/main.nf::NORMALIZE_EDITS_SC"
+   ],
+   [
+    "modules/local/filter_site_frac_sc/main.nf::FILTER_SITE_FRAC_SC",
+    "modules/local/normalize_edits_sc/main.nf::NORMALIZE_EDITS_SC"
    ],
    [
     "modules/local/gunzip/main.nf::GUNZIP",
@@ -879,7 +891,9 @@
    "label": "featurecounts-step",
    "output_content_types": [],
    "parents": [
-    "gunzip-step"
+    "gunzip-step",
+    "infer-strandedness-step",
+    "star-align-step"
    ],
    "read": {
     "parents": "subworkflows/local/bulk_preprocess/main.nf: FEATURECOUNTS(...)"
@@ -900,6 +914,7 @@
    "output_content_types": [],
    "parents": [
     "gunzip-step",
+    "marine-bulk-step",
     "prepare-dbsnp-step"
    ],
    "read": {
@@ -944,7 +959,13 @@
    "input_content_types": [],
    "label": "filter-site-frac-sc-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "filter-edits-sc-step",
+    "site-depth-sc-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/sc_marine/main.nf: FILTER_SITE_FRAC_SC(...)"
+   },
    "rule": "FILTER_SITE_FRAC_SC",
    "software": [
     "ribostamp_utils"
@@ -961,7 +982,9 @@
    "output_content_types": [],
    "parents": [
     "flare-generate-regions-step",
-    "samtools-faidx-step"
+    "sailor-step",
+    "samtools-faidx-step",
+    "star-align-step"
    ],
    "read": {
     "parents": "subworkflows/local/bulk_flare/main.nf: FLARE(...)"
@@ -1016,7 +1039,8 @@
    "label": "infer-strandedness-step",
    "output_content_types": [],
    "parents": [
-    "gunzip-step"
+    "gunzip-step",
+    "star-align-step"
    ],
    "read": {
     "parents": "subworkflows/local/bulk_preprocess/main.nf: INFER_STRANDEDNESS(...)"
@@ -1036,12 +1060,8 @@
    "label": "marine-bulk-step",
    "output_content_types": [],
    "parents": [
-    "fastp-step",
-    "fastqc-step",
-    "featurecounts-step",
     "gunzip-step",
     "infer-strandedness-step",
-    "merge-counts-step",
     "star-align-step"
    ],
    "read": {
@@ -1062,6 +1082,7 @@
    "label": "marine-sc-step",
    "output_content_types": [],
    "parents": [
+    "cellranger-step",
     "gunzip-step"
    ],
    "read": {
@@ -1170,11 +1191,8 @@
    "label": "metaplotr-sailor-step",
    "output_content_types": [],
    "parents": [
-    "fastp-step",
-    "fastqc-step",
-    "featurecounts-step",
     "infer-strandedness-step",
-    "merge-counts-step",
+    "sailor-step",
     "star-align-step"
    ],
    "read": {
@@ -1194,7 +1212,13 @@
    "input_content_types": [],
    "label": "normalize-edits-bulk-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "filter-edits-bulk-step",
+    "merge-counts-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/bulk_marine/main.nf: NORMALIZE_EDITS_BULK(...)"
+   },
    "rule": "NORMALIZE_EDITS_BULK",
    "software": [
     "python",
@@ -1213,12 +1237,10 @@
    "label": "normalize-edits-sailor-step",
    "output_content_types": [],
    "parents": [
-    "fastp-step",
-    "fastqc-step",
-    "featurecounts-step",
     "gunzip-step",
     "infer-strandedness-step",
     "merge-counts-step",
+    "sailor-step",
     "star-align-step"
    ],
    "read": {
@@ -1242,6 +1264,9 @@
    "label": "normalize-edits-sc-step",
    "output_content_types": [],
    "parents": [
+    "cellranger-step",
+    "filter-edits-sc-step",
+    "filter-site-frac-sc-step",
     "gunzip-step"
    ],
    "read": {
@@ -1278,11 +1303,7 @@
    "label": "sailor-step",
    "output_content_types": [],
    "parents": [
-    "fastp-step",
-    "fastqc-step",
-    "featurecounts-step",
     "infer-strandedness-step",
-    "merge-counts-step",
     "prepare-dbsnp-step",
     "samtools-faidx-step",
     "star-align-step"
@@ -1319,7 +1340,13 @@
    "input_content_types": [],
    "label": "site-depth-sc-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "cellranger-step",
+    "filter-edits-sc-step"
+   ],
+   "read": {
+    "parents": "subworkflows/local/sc_marine/main.nf: SITE_DEPTH_SC(...)"
+   },
    "rule": "SITE_DEPTH_SC",
    "software": [
     "marine"

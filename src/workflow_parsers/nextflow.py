@@ -160,7 +160,10 @@ class _Nextflow:
                 if output == "versions" or alias not in outs:
                     continue
                 emitted = outs[alias]  # an output name we didn't find stands for all of them
-                found |= emitted.get(output) or set().union(*emitted.values())
+                found |= emitted[output] if output in emitted else set().union(*emitted.values())
+            for alias in re.findall(r"\b(\w+)\s*\(\s*\)", expr):  # `X(...).reads`, its arguments cut
+                if alias in outs:
+                    found |= set().union(*outs[alias].values())
             for word in set(re.findall(r"\b[a-z_]\w*\b", expr)) & set(variables):
                 found |= variables[word]
             return found
@@ -169,6 +172,11 @@ class _Nextflow:
         for kind, _, text in _statements(main, names):
             if kind == "assign":
                 target, expr = text
+                held = outs.get(expr.strip())
+                if held is not None:  # `ch = STAR_ALIGN`, then `ch.out.bam`: both branches of an if add up
+                    kept = outs[target] = {**outs.get(target, {})}
+                    for output, found in held.items():
+                        kept[output] = kept.get(output, set()) | found
                 variables[target] = variables.get(target, set()) | sources(expr)
                 continue
             alias, args = text
@@ -234,11 +242,11 @@ def _statements(main: str, names: dict[str, tuple[str, str, str]]):
     for match in re.finditer(r"\b(\w+)\s*\(", main):
         if match.group(1) in names and not main[:match.start()].rstrip().endswith("."):
             events.append((match.start(), "call", (match.group(1), _parened(main, match.end()))))
-    for match in re.finditer(r"(?m)^\s*(\w+)\s*=(?!=)\s*", main):
+    for match in re.finditer(r"(?m)^\s*(?:def\s+)?(\w+)\s*=(?!=)\s*", main):
         events.append((match.start(), "assign", (match.group(1), _statement_text(main, match.end()))))
     for match in re.finditer(r"\.set\s*\{\s*(\w+)\s*\}", main):
-        line_start = main.rfind("\n", 0, match.start()) + 1
-        events.append((match.start(), "assign", (match.group(1), main[line_start:match.start()])))
+        expr = main[_statement_start(main, match.start()):match.start()]
+        events.append((match.start(), "assign", (match.group(1), _without_call_args(expr, names))))
     for position, kind, text in sorted(events, key=lambda e: e[0]):
         yield kind, position, text
 
@@ -252,15 +260,37 @@ def _parened(text: str, start: int) -> str:
 
 
 def _statement_text(text: str, start: int) -> str:
-    """From `start` to the end of the line, plus following lines while brackets are open."""
+    """From `start` to the end of the line, plus following lines while brackets are open or the
+    next line carries the statement on: a chained call (`.map`) or a ternary branch (`?`, `:`)."""
     depth, end = 0, start
     while end < len(text):
         char = text[end]
         depth += {"(": 1, "[": 1, "{": 1, ")": -1, "]": -1, "}": -1}.get(char, 0)
-        if char == "\n" and depth <= 0:
+        if char == "\n" and depth <= 0 and not text[end:].lstrip().startswith((".", "?", ":")):
             break
         end += 1
     return text[start:end]
+
+
+def _statement_start(text: str, end: int) -> int:
+    """Where the statement ending at `end` begins: back over lines that carry it on (they start
+    with a dot or a closing bracket) and lines inside brackets it closes."""
+    start = text.rfind("\n", 0, end) + 1
+    while start:
+        part = text[start:end]
+        opened = sum(part.count(c) for c in "([{") - sum(part.count(c) for c in ")]}")
+        if opened >= 0 and not text[start:].lstrip().startswith((".", ")", "]", "}", "?", ":")):
+            break
+        start = text.rfind("\n", 0, start - 1) + 1
+    return start
+
+
+def _without_call_args(expr: str, names: dict[str, tuple[str, str, str]]) -> str:
+    """`X ( a, b ).reads` -> `X().reads`: what a call was given is not what comes out of it."""
+    for match in reversed(list(re.finditer(r"\b(\w+)\s*\(", expr))):
+        if match.group(1) in names:
+            expr = expr[:match.end()] + expr[match.end() + len(_parened(expr, match.end())):]
+    return expr
 
 
 def _split_args(args: str) -> list[str]:
