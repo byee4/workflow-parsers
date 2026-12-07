@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/byee4/workflow-parsers/blob/main/src/workflow_parsers/plan.schema.json",
+  "title": "Workflow plan",
+  "description": "What workflow-parsers read from a Snakemake or Nextflow repository: its steps, software, structure and what was left out. One JSON object, UTF-8.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "format_version", "source", "engine", "entrypoint", "steps", "software", "graph", "skipped",
+               "name", "version", "repository_url", "description", "preferred_assay_titles", "source_url",
+               "git_commit", "container_image", "workflow_definition"],
+  "properties": {
+    "format": {"const": "workflow-plan"},
+    "format_version": {"const": "1.0", "description": "Changes when a field is renamed, removed or changes meaning."},
+    "parser_version": {"type": "string", "description": "The workflow-parsers release that wrote the file."},
+    "source": {"enum": ["snakemake code", "nextflow code"], "description": "How the plan was made."},
+    "engine": {"enum": ["snakemake", "nextflow"]},
+    "entrypoint": {"type": "string", "description": "Repository-relative path of the file the workflow starts from."},
+    "steps": {"type": "array", "items": {"$ref": "#/$defs/step"},
+              "description": "One per rule or process that has at least one pinned software, in the order read."},
+    "software": {"type": "array", "items": {"$ref": "#/$defs/software"},
+                 "description": "Each exactly pinned package or versioned container image, once."},
+    "graph": {"$ref": "#/$defs/graph"},
+    "skipped": {"type": "array", "items": {"type": "string"},
+                "description": "One sentence per thing left out, and why, in the order met."},
+    "name": {"$ref": "#/$defs/blank", "description": "Pipeline name. Not in the code; the caller fills it."},
+    "version": {"$ref": "#/$defs/blank", "description": "Pipeline version. The caller fills it."},
+    "repository_url": {"$ref": "#/$defs/blank"},
+    "description": {"$ref": "#/$defs/blank"},
+    "preferred_assay_titles": {"type": "array", "items": {"type": "string"}, "description": "IGVF assay titles. The caller fills it."},
+    "source_url": {"$ref": "#/$defs/blank"},
+    "git_commit": {"$ref": "#/$defs/blank"},
+    "container_image": {"$ref": "#/$defs/blank"},
+    "workflow_definition": {"$ref": "#/$defs/blank", "description": "Text of the entry point. The caller fills it."}
+  },
+  "$defs": {
+    "blank": {"type": "string", "description": "Written as an empty string by the parsers; filled by the caller."},
+    "id": {"type": "string", "pattern": "^.+::\\w+$", "description": "<file>::<rule or process name>"},
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rule", "file", "label", "title", "description", "software", "parents",
+                   "analysis_step_types", "input_content_types", "output_content_types"],
+      "properties": {
+        "rule": {"type": "string", "description": "The rule or process name as written."},
+        "file": {"type": "string", "description": "Repository-relative path of the file that defines it."},
+        "label": {"type": "string", "pattern": "^[a-z0-9-]*-step$", "description": "The name in lower case with dashes, plus -step."},
+        "title": {"type": "string", "description": "A placeholder: the name with spaces, plus ' step'."},
+        "description": {"type": "string", "description": "Blank; the caller fills it."},
+        "software": {"type": "array", "minItems": 1, "items": {"type": "string"}, "description": "Keys of entries in software."},
+        "parents": {"type": "array", "items": {"type": "string"}, "description": "Labels of the steps whose outputs this one reads. Never forms a loop."},
+        "group": {"type": "string", "description": "Where it sits: the rule file (Snakemake) or the workflow path, A > B (Nextflow)."},
+        "read": {"type": "object", "additionalProperties": false,
+                 "properties": {"parents": {"type": "string"}},
+                 "description": "For each field read from the code, where it came from."},
+        "analysis_step_types": {"type": "array", "items": {"type": "string"}, "description": "IGVF step types. Blank; the caller fills it."},
+        "input_content_types": {"type": "array", "items": {"type": "string"}, "description": "Blank; the caller fills it."},
+        "output_content_types": {"type": "array", "items": {"type": "string"}, "description": "Blank; the caller fills it."}
+      }
+    },
+    "software": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "name", "version", "title", "source_url", "description", "version_source_url"],
+      "properties": {
+        "key": {"type": "string", "description": "The name, or 'name version' when two versions of one tool are used."},
+        "name": {"type": "string"},
+        "version": {"type": "string", "description": "As pinned; a leading digit gets a v (2.7.10a becomes v2.7.10a)."},
+        "title": {"type": "string", "description": "Blank; the caller fills it."},
+        "source_url": {"type": "string", "description": "The conda channel or PyPI page, or the nf-core meta.yml homepage; else blank."},
+        "description": {"type": "string", "description": "From nf-core meta.yml; else blank."},
+        "version_source_url": {"type": "string", "description": "Blank; the caller fills it."},
+        "read": {"type": "object", "additionalProperties": false,
+                 "properties": {"source_url": {"type": "string"}, "description": {"type": "string"}},
+                 "description": "For each field read from a meta.yml, its path."}
+      }
+    },
+    "graph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nodes", "edges"],
+      "description": "Every rule or process, steps or not, and the arrows between them.",
+      "properties": {
+        "nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}},
+        "edges": {"type": "array", "description": "[parent id, child id]",
+                  "items": {"type": "array", "prefixItems": [{"$ref": "#/$defs/id"}, {"$ref": "#/$defs/id"}],
+                            "minItems": 2, "maxItems": 2}}
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "kind", "file", "line", "group", "used"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "name": {"type": "string"},
+        "kind": {"enum": ["rule", "process"]},
+        "file": {"type": "string"},
+        "line": {"type": "integer", "minimum": 0, "description": "Line of the definition; 0 if not found."},
+        "group": {"type": "string"},
+        "used": {"type": "array", "items": {"$ref": "#/$defs/use"},
+                 "description": "Where it is brought in (Snakemake include, module, use rule) or called (Nextflow)."}
+      }
+    },
+    "use": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "line", "text", "context"],
+      "properties": {
+        "file": {"type": "string"},
+        "line": {"type": "integer", "minimum": 0},
+        "text": {"type": "string", "description": "The line as written, or ALIAS(...) for a Nextflow call."},
+        "context": {"type": "string", "description": "The enclosing if/elif/else line (Snakemake) or workflow path (Nextflow); may be blank."}
+      }
+    }
+  }
+}

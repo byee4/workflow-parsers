@@ -12,7 +12,30 @@ PyYAML, so it is safe to point at a repository you don't trust.
 pip install "workflow-parsers @ https://github.com/byee4/workflow-parsers/archive/refs/tags/v0.1.0.tar.gz"
 ```
 
+The folder reader, command line and plan file below are on `main` (0.2.0, not yet tagged):
+
+```bash
+pip install "workflow-parsers @ https://github.com/byee4/workflow-parsers/archive/refs/heads/main.tar.gz"
+```
+
 ## Use
+
+From the command line, point it at the pipeline's folder:
+
+```bash
+python -m workflow_parsers path/to/pipeline -o workflow-plan.json
+```
+
+From Python:
+
+```python
+from workflow_parsers import files_from_folder, plan_from_code, to_document
+
+plan = plan_from_code(files_from_folder("path/to/pipeline"))
+document = to_document(plan)   # the plan as written to a file
+```
+
+Or pass the files yourself:
 
 ```python
 from workflow_parsers import plan_from_code
@@ -30,6 +53,27 @@ plan["skipped"]     # what was left out, and why
 `files` maps repository-relative paths to text. The caller decides which files to pass; the parsers
 look at `Snakefile`, `*.smk`, root-level `*.py` Snakefiles, `*.nf`, conda environment files and
 nf-core `meta.yml`.
+
+## The plan file
+
+A plan file is one JSON object, UTF-8, conventionally named `workflow-plan.json`. Its schema is
+[`src/workflow_parsers/plan.schema.json`](src/workflow_parsers/plan.schema.json) (JSON Schema
+2020-12), and every corpus plan is checked against it.
+
+| Field | What it holds |
+|---|---|
+| `format`, `format_version`, `parser_version` | `"workflow-plan"`, `"1.0"`, and the release that wrote it |
+| `source`, `engine`, `entrypoint` | how it was read, `snakemake` or `nextflow`, and the starting file |
+| `steps[]` | `rule`, `file`, `label`, `title`, `software` (keys), `parents` (labels), `group`, `read` |
+| `software[]` | `key`, `name`, `version`, `source_url`, `description`, `read` |
+| `graph.nodes[]` | every rule or process: `id` (`<file>::<name>`), `kind`, `file`, `line`, `group`, `used[]` |
+| `graph.edges[]` | `[parent id, child id]` |
+| `skipped[]` | one sentence per thing left out, and why |
+| `name`, `version`, `repository_url`, ... | blank: not in the code, filled by the caller |
+
+`files_from_folder` reads `Snakefile`, `*.smk`, `*.nf`, `*.yaml`, `*.yml` and root-level `*.py`
+Snakefiles. It skips links, files over 2 MB, and the folders `.git`, `.github`, `.test`, `assets`,
+`docs`, `example`, `test-datasets` and `tests`.
 
 ## What is read
 

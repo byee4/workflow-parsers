@@ -21,9 +21,10 @@ from typing import Any
 
 from . import nextflow, snakemake
 from .common import Collector, ImportProblem, label_slug, reaches
+from .folder import files_from_folder, to_document
 
-__version__ = "0.1.0"
-__all__ = ["READERS", "ImportProblem", "plan_from_code"]
+__version__ = "0.2.0"
+__all__ = ["READERS", "ImportProblem", "files_from_folder", "plan_from_code", "to_document"]
 
 READERS = {snakemake.ENGINE: snakemake, nextflow.ENGINE: nextflow}
 MAX_PARENTS = 40

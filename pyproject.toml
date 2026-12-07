@@ -4,14 +4,17 @@ build-backend = "hatchling.build"
 
 [project]
 name = "workflow-parsers"
-version = "0.1.0"
+version = "0.2.0"
 description = "Read a Snakemake or Nextflow pipeline's steps, software and structure from its code, without running it."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["pyyaml>=6.0"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.2", "ruff>=0.6"]
+dev = ["jsonschema>=4.23", "pytest>=8.2", "ruff>=0.6"]
+
+[project.scripts]
+workflow-parsers = "workflow_parsers.folder:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/workflow_parsers"]
