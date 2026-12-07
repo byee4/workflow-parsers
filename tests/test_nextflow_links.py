@@ -89,3 +89,74 @@ def test_stampseq_links_checked_by_hand():
     for wrong in [("FASTQC", "MARINE_BULK"), ("FASTP", "SAILOR"), ("FASTQC", "SAILOR"),
                   ("FEATURECOUNTS", "MARINE_BULK")]:
         assert wrong not in edges
+
+
+# Cut down from nf-core/rnaseq: a process kept in a variable (subworkflows/local/align_star), and
+# channels named by `.set { }` at the end of a statement that spans lines
+# (subworkflows/nf-core/fastq_qc_trim_filter_setstrandedness).
+MORE = {
+    "main.nf": """
+include { CAT       } from './modules/cat'
+include { TRIM      } from './modules/trim'
+include { STAR      } from './modules/star'
+include { FASTSTAR  } from './modules/faststar'
+include { STATS     } from './modules/stats'
+include { SORT      } from './modules/sort'
+include { QC        } from './modules/qc'
+
+workflow {
+    main:
+    ch_input
+        .branch { meta, fastqs ->
+            single: fastqs.size() == 1
+            return [meta, fastqs]
+            multiple: true
+            return [meta, fastqs]
+        }
+        .set { ch_fastq }
+
+    CAT (
+        ch_fastq.multiple
+    ).reads.mix(ch_fastq.single).set { ch_reads }
+
+    TRIM ( ch_reads )
+    TRIM.out.out
+        .filter { meta, reads -> reads }
+        .map { meta, reads -> [ meta, reads ] }
+        .set { ch_trimmed }
+
+    if (params.fast) {
+        FASTSTAR ( ch_trimmed )
+        ch_star_out = FASTSTAR
+    } else {
+        STAR ( ch_trimmed )
+        ch_star_out = STAR
+    }
+    SORT ( ch_star_out.out.out )
+    STATS ( TRIM.out.out )
+    QC ( ch_input )
+}
+""",
+    **{f"modules/{name.lower()}.nf": _process(name)
+       for name in ("CAT", "TRIM", "STAR", "FASTSTAR", "STATS", "SORT", "QC")},
+}
+
+
+def test_a_process_kept_in_a_variable_links_through_its_outputs():
+    parents = _parents(plan_from_code(MORE))
+    assert parents["SORT"] == ["faststar", "star"]
+
+
+def test_set_at_the_end_of_a_statement_over_several_lines_names_the_whole_statement():
+    parents = _parents(plan_from_code(MORE))
+    assert parents["STAR"] == parents["FASTSTAR"] == ["trim"]  # TRIM.out ... .set { ch_trimmed }
+    assert parents["TRIM"] == ["cat"]                           # CAT ( ... ).reads.mix(...).set { ch_reads }
+    assert parents["CAT"] == parents["QC"] == []                # an input channel, not a step
+
+
+def test_rnaseq_links_checked_by_hand():
+    edges = {(a.split("::")[1], b.split("::")[1]) for a, b in plan("rnaseq")["graph"]["edges"]}
+    # subworkflows/local/align_star/main.nf: ch_star_out = STAR_ALIGN, then ch_star_out.out.bam
+    assert ("STAR_ALIGN", "SAMTOOLS_SORT") in edges
+    # fastq_qc_trim_filter_setstrandedness/main.nf:181: CAT_FASTQ ( ... ).reads ... .set { ch_filtered_reads }
+    assert ("CAT_FASTQ", "FASTQC") in edges

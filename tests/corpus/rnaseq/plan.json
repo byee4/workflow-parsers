@@ -55,7 +55,15 @@
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT"
+   ],
+   [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
     "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT"
    ],
    [
@@ -64,6 +72,10 @@
    ],
    [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT"
    ],
    [
@@ -75,11 +87,23 @@
     "modules/nf-core/sortmerna/main.nf::SORTMERNA"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/sortmerna/main.nf::SORTMERNA"
    ],
    [
     "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/sortmerna/main.nf::SORTMERNA"
    ],
    [
@@ -135,7 +159,23 @@
     "modules/nf-core/bowtie2/build/main.nf::BOWTIE2_BUILD"
    ],
    [
+    "modules/nf-core/seqkit/replace/main.nf::SEQKIT_REPLACE",
+    "modules/nf-core/bowtie2/build/main.nf::BOWTIE2_BUILD"
+   ],
+   [
     "modules/local/preprocess_transcripts_fasta_gencode/main.nf::PREPROCESS_TRANSCRIPTS_FASTA_GENCODE",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
     "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
    ],
    [
@@ -147,11 +187,39 @@
     "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
    ],
    [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
     "modules/nf-core/gffread/main.nf::GFFREAD",
     "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
    ],
    [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/salmon/index/main.nf::SALMON_INDEX"
    ],
    [
@@ -195,6 +263,18 @@
     "modules/nf-core/fq/lint/main.nf::FQ_LINT"
    ],
    [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/fq/lint/main.nf::FQ_LINT"
    ],
@@ -203,7 +283,15 @@
     "modules/nf-core/fq/lint/main.nf::FQ_LINT"
    ],
    [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT"
+   ],
+   [
     "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/fq/lint/main.nf::FQ_LINT"
    ],
    [
@@ -215,6 +303,18 @@
     "modules/nf-core/fastqc/main.nf::FASTQC"
    ],
    [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/fastqc/main.nf::FASTQC"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/fastqc/main.nf::FASTQC"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/fastqc/main.nf::FASTQC"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/fastqc/main.nf::FASTQC"
    ],
@@ -223,20 +323,40 @@
     "modules/nf-core/fastqc/main.nf::FASTQC"
    ],
    [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/fastqc/main.nf::FASTQC"
+   ],
+   [
     "modules/nf-core/sortmerna/main.nf::SORTMERNA",
     "modules/nf-core/fastqc/main.nf::FASTQC"
    ],
    [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/fastqc/main.nf::FASTQC"
+   ],
+   [
     "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/fastqc/main.nf::FASTQC"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT"
    ],
    [
     "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE"
    ],
    [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
@@ -247,7 +367,15 @@
     "modules/nf-core/trimgalore/main.nf::TRIMGALORE"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/fastp/main.nf::FASTP"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/fastp/main.nf::FASTP"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/fastp/main.nf::FASTP"
    ],
    [
@@ -259,6 +387,14 @@
     "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
    ],
@@ -267,11 +403,95 @@
     "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
    ],
    [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
+   ],
+   [
     "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR"
+   ],
+   [
+    "modules/nf-core/seqkit/replace/main.nf::SEQKIT_REPLACE",
+    "modules/nf-core/seqkit/replace/main.nf::SEQKIT_REPLACE"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
    ],
    [
     "modules/nf-core/bowtie2/build/main.nf::BOWTIE2_BUILD",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN"
    ],
    [
@@ -307,7 +527,51 @@
     "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ"
    ],
    [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
+    "modules/nf-core/fq/subsample/main.nf::FQ_SUBSAMPLE"
+   ],
+   [
     "modules/local/preprocess_transcripts_fasta_gencode/main.nf::PREPROCESS_TRANSCRIPTS_FASTA_GENCODE",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
@@ -319,11 +583,23 @@
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
     "modules/nf-core/custom/gtffilter/main.nf::CUSTOM_GTFFILTER",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
@@ -339,7 +615,23 @@
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
@@ -351,10 +643,50 @@
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
+   ],
+   [
     "modules/nf-core/umitools/prepareforrsem/main.nf::UMITOOLS_PREPAREFORRSEM",
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT"
    ],
    [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
     "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
    ],
@@ -363,8 +695,52 @@
     "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
    ],
    [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
     "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
    ],
    [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
@@ -375,8 +751,52 @@
     "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
    ],
    [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
     "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
    ],
    [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
@@ -387,7 +807,39 @@
     "modules/nf-core/star/align/main.nf::STAR_ALIGN"
    ],
    [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/star/align/main.nf::STAR_ALIGN"
    ],
    [
@@ -419,6 +871,10 @@
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
    ],
@@ -432,6 +888,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT"
    ],
    [
@@ -463,6 +935,10 @@
     "modules/nf-core/samtools/stats/main.nf::SAMTOOLS_STATS"
    ],
    [
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/samtools/stats/main.nf::SAMTOOLS_STATS"
+   ],
+   [
     "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
     "modules/nf-core/samtools/stats/main.nf::SAMTOOLS_STATS"
    ],
@@ -479,6 +955,10 @@
     "modules/nf-core/samtools/flagstat/main.nf::SAMTOOLS_FLAGSTAT"
    ],
    [
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/samtools/flagstat/main.nf::SAMTOOLS_FLAGSTAT"
+   ],
+   [
     "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
     "modules/nf-core/samtools/flagstat/main.nf::SAMTOOLS_FLAGSTAT"
    ],
@@ -495,12 +975,28 @@
     "modules/nf-core/samtools/idxstats/main.nf::SAMTOOLS_IDXSTATS"
    ],
    [
+    "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/samtools/idxstats/main.nf::SAMTOOLS_IDXSTATS"
+   ],
+   [
     "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
     "modules/nf-core/samtools/idxstats/main.nf::SAMTOOLS_IDXSTATS"
    ],
    [
     "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/samtools/idxstats/main.nf::SAMTOOLS_IDXSTATS"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
    ],
    [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
@@ -511,7 +1007,39 @@
     "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
    ],
    [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN"
    ],
    [
@@ -591,6 +1119,10 @@
     "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
     "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
    ],
@@ -600,6 +1132,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION"
    ],
    [
@@ -627,6 +1175,10 @@
     "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
     "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
    ],
@@ -639,8 +1191,32 @@
     "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
    ],
    [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
+   ],
+   [
     "modules/nf-core/umitools/prepareforrsem/main.nf::UMITOOLS_PREPAREFORRSEM",
     "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION"
+   ],
+   [
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION",
+    "modules/nf-core/custom/rsemmergecounts/main.nf::CUSTOM_RSEMMERGECOUNTS"
+   ],
+   [
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION",
+    "modules/nf-core/custom/rsemmergecounts/main.nf::CUSTOM_RSEMMERGECOUNTS"
    ],
    [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
@@ -655,7 +1231,15 @@
     "modules/nf-core/custom/tx2gene/main.nf::CUSTOM_TX2GENE"
    ],
    [
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION",
+    "modules/nf-core/custom/tx2gene/main.nf::CUSTOM_TX2GENE"
+   ],
+   [
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/custom/tx2gene/main.nf::CUSTOM_TX2GENE"
+   ],
+   [
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION",
     "modules/nf-core/custom/tx2gene/main.nf::CUSTOM_TX2GENE"
    ],
    [
@@ -667,7 +1251,15 @@
     "modules/nf-core/tximeta/tximport/main.nf::TXIMETA_TXIMPORT"
    ],
    [
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION",
+    "modules/nf-core/tximeta/tximport/main.nf::TXIMETA_TXIMPORT"
+   ],
+   [
     "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/tximeta/tximport/main.nf::TXIMETA_TXIMPORT"
+   ],
+   [
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION",
     "modules/nf-core/tximeta/tximport/main.nf::TXIMETA_TXIMPORT"
    ],
    [
@@ -687,11 +1279,19 @@
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
     "modules/nf-core/bowtie2/build/main.nf::BOWTIE2_BUILD",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
@@ -703,6 +1303,14 @@
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/fq/lint/main.nf::FQ_LINT",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
     "modules/nf-core/gffread/main.nf::GFFREAD",
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
@@ -711,7 +1319,23 @@
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
@@ -720,6 +1344,34 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
+   ],
+   [
+    "modules/nf-core/umitools/extract/main.nf::UMITOOLS_EXTRACT",
     "modules/nf-core/kallisto/quant/main.nf::KALLISTO_QUANT"
    ],
    [
@@ -747,6 +1399,10 @@
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
    ],
@@ -756,6 +1412,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES"
    ],
    [
@@ -779,6 +1451,10 @@
     "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
    ],
@@ -792,6 +1468,14 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
     "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
    ],
    [
@@ -799,6 +1483,14 @@
     "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
    ],
    [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE"
+   ],
+   [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
     "modules/nf-core/stringtie/merge/main.nf::STRINGTIE_MERGE"
    ],
@@ -807,6 +1499,10 @@
     "modules/nf-core/stringtie/merge/main.nf::STRINGTIE_MERGE"
    ],
    [
+    "modules/nf-core/stringtie/stringtie/main.nf::STRINGTIE_STRINGTIE",
+    "modules/nf-core/stringtie/merge/main.nf::STRINGTIE_MERGE"
+   ],
+   [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
     "modules/nf-core/rustqc/main.nf::RUSTQC"
    ],
@@ -827,6 +1523,10 @@
     "modules/nf-core/rustqc/main.nf::RUSTQC"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rustqc/main.nf::RUSTQC"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rustqc/main.nf::RUSTQC"
    ],
@@ -840,6 +1540,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/rustqc/main.nf::RUSTQC"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rustqc/main.nf::RUSTQC"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rustqc/main.nf::RUSTQC"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rustqc/main.nf::RUSTQC"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/rustqc/main.nf::RUSTQC"
    ],
    [
@@ -863,6 +1579,10 @@
     "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
    ],
@@ -876,6 +1596,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/preseq/lcextrap/main.nf::PRESEQ_LCEXTRAP"
    ],
    [
@@ -899,6 +1635,10 @@
     "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
    ],
@@ -912,6 +1652,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/subread/featurecounts/main.nf::SUBREAD_FEATURECOUNTS"
    ],
    [
@@ -951,6 +1707,10 @@
     "modules/nf-core/dupradar/main.nf::DUPRADAR"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/dupradar/main.nf::DUPRADAR"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/dupradar/main.nf::DUPRADAR"
    ],
@@ -967,6 +1727,22 @@
     "modules/nf-core/dupradar/main.nf::DUPRADAR"
    ],
    [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/dupradar/main.nf::DUPRADAR"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/dupradar/main.nf::DUPRADAR"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/dupradar/main.nf::DUPRADAR"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/dupradar/main.nf::DUPRADAR"
+   ],
+   [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
     "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
    ],
@@ -987,6 +1763,10 @@
     "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
    ],
@@ -1003,6 +1783,22 @@
     "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
    ],
    [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/rseqc/bamstat/main.nf::RSEQC_BAMSTAT"
+   ],
+   [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
     "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
    ],
@@ -1023,6 +1819,10 @@
     "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
    ],
@@ -1039,6 +1839,22 @@
     "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
    ],
    [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/rseqc/innerdistance/main.nf::RSEQC_INNERDISTANCE"
+   ],
+   [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
     "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
    ],
@@ -1059,6 +1875,10 @@
     "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
    ],
@@ -1075,6 +1895,22 @@
     "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
    ],
    [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/rseqc/inferexperiment/main.nf::RSEQC_INFEREXPERIMENT"
+   ],
+   [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
     "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
    ],
@@ -1095,6 +1931,10 @@
     "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
    ],
@@ -1108,6 +1948,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/rseqc/junctionannotation/main.nf::RSEQC_JUNCTIONANNOTATION"
    ],
    [
@@ -1131,6 +1987,10 @@
     "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
    ],
@@ -1144,6 +2004,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/rseqc/junctionsaturation/main.nf::RSEQC_JUNCTIONSATURATION"
    ],
    [
@@ -1167,6 +2043,10 @@
     "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
    ],
@@ -1180,6 +2060,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/rseqc/readdistribution/main.nf::RSEQC_READDISTRIBUTION"
    ],
    [
@@ -1203,6 +2099,10 @@
     "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
    ],
@@ -1216,6 +2116,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/rseqc/readduplication/main.nf::RSEQC_READDUPLICATION"
    ],
    [
@@ -1239,6 +2155,10 @@
     "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
    ],
@@ -1253,6 +2173,26 @@
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
     "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
+    "modules/nf-core/rseqc/tin/main.nf::RSEQC_TIN"
+   ],
+   [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
     "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
@@ -1263,11 +2203,19 @@
     "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
     "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
     "modules/nf-core/custom/gtffilter/main.nf::CUSTOM_GTFFILTER",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
     "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
@@ -1279,7 +2227,23 @@
     "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
     "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
@@ -1288,6 +2252,30 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/local/sample_check_failed/main.nf::SAMPLE_CHECK_FAILED"
    ],
    [
@@ -1315,6 +2303,10 @@
     "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
    ],
@@ -1328,6 +2320,22 @@
    ],
    [
     "modules/nf-core/samtools/sort/main.nf::SAMTOOLS_SORT",
+    "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/bedtools/genomecov/main.nf::BEDTOOLS_GENOMECOV"
    ],
    [
@@ -1351,11 +2359,59 @@
     "modules/nf-core/ucsc/bedgraphtobigwig/main.nf::UCSC_BEDGRAPHTOBIGWIG"
    ],
    [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
    ],
    [
     "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/kraken2/kraken2/main.nf::KRAKEN2_KRAKEN2"
    ],
    [
@@ -1367,11 +2423,59 @@
     "modules/nf-core/bracken/bracken/main.nf::BRACKEN_BRACKEN"
    ],
    [
+    "modules/nf-core/bbmap/bbsplit/main.nf::BBMAP_BBSPLIT",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/bowtie2/align/main.nf::BOWTIE2_ALIGN",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
     "modules/nf-core/fq/lint/main.nf::FQ_LINT",
     "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
    ],
    [
     "modules/nf-core/hisat2/align/main.nf::HISAT2_ALIGN",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/ribodetector/main.nf::RIBODETECTOR",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/salmon/quant/main.nf::SALMON_QUANT",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/sortmerna/main.nf::SORTMERNA",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
+   ],
+   [
+    "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
     "modules/nf-core/sylph/profile/main.nf::SYLPH_PROFILE"
    ],
    [
@@ -1403,6 +2507,10 @@
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
+    "modules/nf-core/cat/fastq/main.nf::CAT_FASTQ",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
     "modules/nf-core/custom/catadditionalfasta/main.nf::CUSTOM_CATADDITIONALFASTA",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
@@ -1416,6 +2524,10 @@
    ],
    [
     "modules/nf-core/dupradar/main.nf::DUPRADAR",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/nf-core/fastp/main.nf::FASTP",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
@@ -1439,6 +2551,10 @@
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
+    "modules/nf-core/parabricks/rnafq2bam/main.nf::PARABRICKS_RNAFQ2BAM",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
     "modules/nf-core/picard/markduplicates/main.nf::PICARD_MARKDUPLICATES",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
@@ -1455,6 +2571,10 @@
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
+    "modules/nf-core/rsem/calculateexpression/main.nf::RSEM_CALCULATEEXPRESSION",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
     "modules/nf-core/rustqc/main.nf::RUSTQC",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
@@ -1464,6 +2584,10 @@
    ],
    [
     "modules/nf-core/samtools/faidx/main.nf::SAMTOOLS_FAIDX",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/nf-core/samtools/fastq/main.nf::SAMTOOLS_FASTQ",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
@@ -1487,6 +2611,14 @@
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
+    "modules/nf-core/sentieon/rsemcalculateexpression/main.nf::SENTIEON_RSEMCALCULATEEXPRESSION",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/nf-core/sentieon/staralign/main.nf::SENTIEON_STARALIGN",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
     "modules/nf-core/seqkit/stats/main.nf::SEQKIT_STATS",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
@@ -1495,11 +2627,23 @@
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
+    "modules/nf-core/star/align/main.nf::STAR_ALIGN",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
     "modules/nf-core/sylphtax/taxprof/main.nf::SYLPHTAX_TAXPROF",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
     "modules/nf-core/trimgalore/main.nf::TRIMGALORE",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/nf-core/umicollapse/main.nf::UMICOLLAPSE",
+    "modules/nf-core/multiqc/main.nf::MULTIQC"
+   ],
+   [
+    "modules/nf-core/umitools/dedup/main.nf::UMITOOLS_DEDUP",
     "modules/nf-core/multiqc/main.nf::MULTIQC"
    ],
    [
@@ -4442,9 +5586,12 @@
    "label": "bbmap-bbsplit-step",
    "output_content_types": [],
    "parents": [
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
+    "fastp-step",
     "fq-lint-step",
     "samtools-faidx-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -4472,10 +5619,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "workflows/rnaseq/main.nf: BEDTOOLS_GENOMECOV_FW(...)"
@@ -4495,7 +5647,17 @@
    "label": "bowtie2-align-step",
    "output_content_types": [],
    "parents": [
-    "bowtie2-build-step"
+    "bbmap-bbsplit-step",
+    "bowtie2-build-step",
+    "cat-fastq-step",
+    "fastp-step",
+    "fq-lint-step",
+    "ribodetector-step",
+    "salmon-quant-step",
+    "samtools-fastq-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/fastq_remove_rrna/main.nf: BOWTIE2_ALIGN(...)"
@@ -4520,7 +5682,8 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "gffread-step",
-    "preprocess-transcripts-fasta-gencode-step"
+    "preprocess-transcripts-fasta-gencode-step",
+    "seqkit-replace-step"
    ],
    "read": {
     "parents": "subworkflows/local/prepare_genome_indices/main.nf: BOWTIE2_BUILD(...)"
@@ -4637,7 +5800,13 @@
    "input_content_types": [],
    "label": "custom-rsemmergecounts-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "rsem-calculateexpression-step",
+    "sentieon-rsemcalculateexpression-step"
+   ],
+   "read": {
+    "parents": "subworkflows/nf-core/quantify_rsem/main.nf: CUSTOM_RSEMMERGECOUNTS(...)"
+   },
    "rule": "CUSTOM_RSEMMERGECOUNTS",
    "software": [
     "sed"
@@ -4656,7 +5825,9 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "kallisto-quant-step",
-    "salmon-quant-step"
+    "rsem-calculateexpression-step",
+    "salmon-quant-step",
+    "sentieon-rsemcalculateexpression-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/quant_tximport_summarizedexperiment/main.nf: CUSTOM_TX2GENE(...)"
@@ -4681,10 +5852,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_qc_rnaseq/main.nf: DUPRADAR(...)"
@@ -4725,7 +5901,9 @@
    "label": "fastp-step",
    "output_content_types": [],
    "parents": [
+    "cat-fastq-step",
     "fq-lint-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -4747,9 +5925,14 @@
    "output_content_types": [],
    "parents": [
     "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
+    "fastp-step",
     "fq-lint-step",
     "ribodetector-step",
+    "samtools-fastq-step",
     "sortmerna-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -4770,8 +5953,11 @@
    "label": "fq-lint-step",
    "output_content_types": [],
    "parents": [
+    "cat-fastq-step",
     "ribodetector-step",
+    "samtools-fastq-step",
     "sortmerna-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -4791,7 +5977,21 @@
    "input_content_types": [],
    "label": "fq-subsample-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
+    "fastp-step",
+    "fq-lint-step",
+    "ribodetector-step",
+    "samtools-fastq-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
+   ],
+   "read": {
+    "parents": "subworkflows/nf-core/fastq_subsample_fq_salmon/main.nf: FQ_SUBSAMPLE(...)"
+   },
    "rule": "FQ_SUBSAMPLE",
    "software": [
     "fq"
@@ -4849,9 +6049,20 @@
    "label": "hisat2-align-step",
    "output_content_types": [],
    "parents": [
+    "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "samtools-faidx-step"
+    "fastp-step",
+    "fq-lint-step",
+    "ribodetector-step",
+    "salmon-quant-step",
+    "samtools-faidx-step",
+    "samtools-fastq-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/fastq_align_hisat2/main.nf: HISAT2_ALIGN(...)"
@@ -4939,16 +6150,31 @@
    "label": "kallisto-quant-step",
    "output_content_types": [],
    "parents": [
+    "bbmap-bbsplit-step",
     "bowtie2-align-step",
     "bowtie2-build-step",
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
+    "fastp-step",
+    "fq-lint-step",
     "gffread-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "preprocess-transcripts-fasta-gencode-step",
+    "ribodetector-step",
+    "salmon-quant-step",
     "samtools-faidx-step",
+    "samtools-fastq-step",
     "samtools-index-step",
     "samtools-sort-step",
+    "sentieon-staralign-step",
+    "sortmerna-step",
+    "star-align-step",
+    "trimgalore-step",
+    "umicollapse-step",
+    "umitools-dedup-step",
+    "umitools-extract-step",
     "umitools-prepareforrsem-step"
    ],
    "read": {
@@ -4969,8 +6195,20 @@
    "label": "kraken2-kraken2-step",
    "output_content_types": [],
    "parents": [
+    "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
+    "fastp-step",
     "fq-lint-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
+    "ribodetector-step",
+    "salmon-quant-step",
+    "samtools-fastq-step",
+    "sentieon-staralign-step",
+    "sortmerna-step",
+    "star-align-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -4998,33 +6236,42 @@
     "bowtie2-align-step",
     "bowtie2-build-step",
     "bracken-bracken-step",
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "custom-multiqccustombiotype-step",
     "deseq2-qc-step",
     "dupradar-step",
+    "fastp-step",
     "fastqc-step",
     "fq-lint-step",
     "hisat2-align-step",
     "kallisto-quant-step",
     "kraken2-kraken2-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "preseq-lcextrap-step",
     "qualimap-rnaseq-step",
     "ribodetector-step",
+    "rsem-calculateexpression-step",
     "rustqc-step",
     "salmon-quant-step",
     "samtools-faidx-step",
+    "samtools-fastq-step",
     "samtools-flagstat-step",
     "samtools-idxstats-step",
     "samtools-index-step",
     "samtools-sort-step",
     "samtools-stats-step",
+    "sentieon-rsemcalculateexpression-step",
+    "sentieon-staralign-step",
     "seqkit-stats-step",
     "sortmerna-step",
+    "star-align-step",
     "sylphtax-taxprof-step",
     "trimgalore-step",
-    "umitools-extract-step"
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/local/multiqc_rnaseq/main.nf: MULTIQC(...)"
@@ -5044,9 +6291,20 @@
    "label": "parabricks-rnafq2bam-step",
    "output_content_types": [],
    "parents": [
+    "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "samtools-faidx-step"
+    "fastp-step",
+    "fq-lint-step",
+    "ribodetector-step",
+    "salmon-quant-step",
+    "samtools-faidx-step",
+    "samtools-fastq-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
    ],
    "read": {
     "parents": "subworkflows/local/align_star/main.nf: PARABRICKS_RNA_FQ2BAM(...)"
@@ -5071,9 +6329,14 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_markduplicates_picard/main.nf: PICARD_MARKDUPLICATES(...)"
@@ -5098,10 +6361,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_qc_rnaseq/main.nf: PRESEQ_LCEXTRAP(...)"
@@ -5142,7 +6410,16 @@
    "input_content_types": [],
    "label": "ribodetector-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "cat-fastq-step",
+    "seqkit-stats-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
+   ],
+   "read": {
+    "parents": "subworkflows/nf-core/fastq_remove_rrna/main.nf: RIBODETECTOR(...)"
+   },
    "rule": "RIBODETECTOR",
    "software": [
     "ribodetector"
@@ -5163,9 +6440,14 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "samtools-faidx-step",
     "samtools-index-step",
     "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step",
     "umitools-prepareforrsem-step"
    ],
    "read": {
@@ -5215,10 +6497,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_BAMSTAT(...)"
@@ -5245,10 +6532,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_INFEREXPERIMENT(...)"
@@ -5275,10 +6567,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_INNERDISTANCE(...)"
@@ -5305,10 +6602,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_JUNCTIONANNOTATION(...)"
@@ -5335,10 +6637,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_JUNCTIONSATURATION(...)"
@@ -5365,10 +6672,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_READDISTRIBUTION(...)"
@@ -5395,10 +6707,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_READDUPLICATION(...)"
@@ -5425,10 +6742,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_rseqc/main.nf: RSEQC_TIN(...)"
@@ -5455,10 +6777,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "workflows/rnaseq/main.nf: RUSTQC(...)"
@@ -5478,11 +6805,21 @@
    "label": "salmon-index-step",
    "output_content_types": [],
    "parents": [
+    "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
+    "fastp-step",
+    "fq-lint-step",
     "gffread-step",
     "preprocess-transcripts-fasta-gencode-step",
-    "samtools-faidx-step"
+    "ribodetector-step",
+    "samtools-faidx-step",
+    "samtools-fastq-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
    ],
    "read": {
     "parents": "subworkflows/local/prepare_genome_indices/main.nf: SALMON_INDEX(...)"
@@ -5502,17 +6839,27 @@
    "label": "salmon-quant-step",
    "output_content_types": [],
    "parents": [
-    "bowtie2-align-step",
+    "bbmap-bbsplit-step",
     "bowtie2-build-step",
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "fq-subsample-step",
+    "fastp-step",
+    "fq-lint-step",
     "gffread-step",
-    "hisat2-align-step",
     "preprocess-transcripts-fasta-gencode-step",
+    "ribodetector-step",
     "samtools-faidx-step",
+    "samtools-fastq-step",
     "samtools-index-step",
     "samtools-sort-step",
+    "sentieon-staralign-step",
+    "sortmerna-step",
+    "star-align-step",
+    "trimgalore-step",
+    "umicollapse-step",
+    "umitools-dedup-step",
+    "umitools-extract-step",
     "umitools-prepareforrsem-step"
    ],
    "read": {
@@ -5579,6 +6926,7 @@
    "parents": [
     "picard-markduplicates-step",
     "samtools-index-step",
+    "samtools-sort-step",
     "umicollapse-step",
     "umitools-dedup-step"
    ],
@@ -5604,6 +6952,7 @@
    "parents": [
     "picard-markduplicates-step",
     "samtools-index-step",
+    "samtools-sort-step",
     "umicollapse-step",
     "umitools-dedup-step"
    ],
@@ -5652,14 +7001,16 @@
    "label": "samtools-sort-step",
    "output_content_types": [],
    "parents": [
-    "bowtie2-align-step",
     "bowtie2-build-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "gffread-step",
-    "hisat2-align-step",
     "preprocess-transcripts-fasta-gencode-step",
-    "samtools-faidx-step"
+    "samtools-faidx-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_sort_stats_samtools/main.nf: SAMTOOLS_SORT(...)"
@@ -5688,6 +7039,7 @@
     "preprocess-transcripts-fasta-gencode-step",
     "samtools-faidx-step",
     "samtools-index-step",
+    "samtools-sort-step",
     "umicollapse-step",
     "umitools-dedup-step"
    ],
@@ -5711,7 +7063,6 @@
    "label": "samtools-view-step",
    "output_content_types": [],
    "parents": [
-    "bowtie2-align-step",
     "bowtie2-build-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
@@ -5743,9 +7094,14 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "samtools-faidx-step",
     "samtools-index-step",
     "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step",
     "umitools-prepareforrsem-step"
    ],
    "read": {
@@ -5792,9 +7148,14 @@
    "label": "sentieon-staralign-step",
    "output_content_types": [],
    "parents": [
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "samtools-faidx-step"
+    "ribodetector-step",
+    "samtools-faidx-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
    ],
    "read": {
     "parents": "subworkflows/local/align_star/main.nf: SENTIEON_STAR_ALIGN(...)"
@@ -5829,9 +7190,9 @@
    "label": "seqkit-stats-step",
    "output_content_types": [],
    "parents": [
-    "bbmap-bbsplit-step",
-    "fq-lint-step",
+    "cat-fastq-step",
     "sortmerna-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -5852,6 +7213,8 @@
    "label": "sortmerna-step",
    "output_content_types": [],
    "parents": [
+    "cat-fastq-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -5872,9 +7235,14 @@
    "label": "star-align-step",
    "output_content_types": [],
    "parents": [
+    "cat-fastq-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "samtools-faidx-step"
+    "ribodetector-step",
+    "samtools-faidx-step",
+    "sortmerna-step",
+    "trimgalore-step",
+    "umitools-extract-step"
    ],
    "read": {
     "parents": "subworkflows/local/align_star/main.nf: STAR_ALIGN(...)"
@@ -5924,7 +7292,8 @@
    "output_content_types": [],
    "parents": [
     "custom-catadditionalfasta-step",
-    "custom-gtffilter-step"
+    "custom-gtffilter-step",
+    "stringtie-stringtie-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_stringtie_merge/main.nf: STRINGTIE_MERGE(...)"
@@ -5949,11 +7318,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
     "samtools-sort-step",
-    "stringtie-merge-step"
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_stringtie_merge/main.nf: STRINGTIE_STRINGTIE(...)"
@@ -5978,10 +7351,15 @@
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
     "picard-markduplicates-step",
     "samtools-faidx-step",
     "samtools-index-step",
-    "samtools-sort-step"
+    "samtools-sort-step",
+    "sentieon-staralign-step",
+    "star-align-step",
+    "umicollapse-step",
+    "umitools-dedup-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_qc_rnaseq/main.nf: SUBREAD_FEATURECOUNTS(...)"
@@ -6022,8 +7400,20 @@
    "label": "sylph-profile-step",
    "output_content_types": [],
    "parents": [
+    "bbmap-bbsplit-step",
+    "bowtie2-align-step",
+    "cat-fastq-step",
+    "fastp-step",
     "fq-lint-step",
     "hisat2-align-step",
+    "parabricks-rnafq2bam-step",
+    "ribodetector-step",
+    "salmon-quant-step",
+    "samtools-fastq-step",
+    "sentieon-staralign-step",
+    "sortmerna-step",
+    "star-align-step",
+    "trimgalore-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -6064,7 +7454,7 @@
    "label": "trimgalore-step",
    "output_content_types": [],
    "parents": [
-    "fq-lint-step",
+    "cat-fastq-step",
     "umitools-extract-step"
    ],
    "read": {
@@ -6087,7 +7477,9 @@
    "parents": [
     "custom-tx2gene-step",
     "kallisto-quant-step",
-    "salmon-quant-step"
+    "rsem-calculateexpression-step",
+    "salmon-quant-step",
+    "sentieon-rsemcalculateexpression-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/quant_tximport_summarizedexperiment/main.nf: TXIMETA_TXIMPORT(...)"
@@ -6155,8 +7547,7 @@
     "bowtie2-build-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "samtools-faidx-step",
-    "samtools-sort-step"
+    "samtools-faidx-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_dedup_stats_samtools_umicollapse/main.nf: UMICOLLAPSE(...)"
@@ -6179,9 +7570,7 @@
     "bowtie2-build-step",
     "custom-catadditionalfasta-step",
     "custom-gtffilter-step",
-    "samtools-faidx-step",
-    "samtools-sort-step",
-    "samtools-view-step"
+    "samtools-faidx-step"
    ],
    "read": {
     "parents": "subworkflows/nf-core/bam_dedup_stats_samtools_umitools/main.nf: UMITOOLS_DEDUP(...)"
@@ -6210,7 +7599,12 @@
    "input_content_types": [],
    "label": "umitools-extract-step",
    "output_content_types": [],
-   "parents": [],
+   "parents": [
+    "cat-fastq-step"
+   ],
+   "read": {
+    "parents": "subworkflows/nf-core/fastq_fastqc_umitools_trimgalore/main.nf: UMITOOLS_EXTRACT(...)"
+   },
    "rule": "UMITOOLS_EXTRACT",
    "software": [
     "pysam",
