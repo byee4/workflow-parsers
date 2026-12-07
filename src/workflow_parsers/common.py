@@ -106,8 +106,17 @@ class Collector:
 
 
 def clean_version(version: str) -> str:
+    """A version in the form IGVF takes: v, then up to four dotted parts that each start with a digit.
+
+    1.1_3 -> v1.1.3, 4.8.0-1 -> v4.8.0.1, 0.8.1.post1 -> v0.8.1post1. Text that does not start
+    with a digit (latest, a branch name) is returned as it is.
+    """
     version = str(version or "").strip()
-    return f"v{version}" if version[:1].isdigit() else version
+    bare = version[1:] if version[:1] == "v" and version[1:2].isdigit() else version
+    if not bare[:1].isdigit():
+        return version
+    bare = re.sub(r"[_+-]", ".", bare)
+    return "v" + re.sub(r"\.(?=[^0-9])", "", bare)
 
 
 def label_slug(name: str) -> str:
