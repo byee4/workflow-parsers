@@ -50,6 +50,23 @@ def to_document(plan: dict[str, Any]) -> dict[str, Any]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Read command-line arguments and emit a workflow plan as JSON.
+
+    Parameters
+    ----------
+    argv : list of str, optional
+        Arguments excluding the program name. ``None`` reads from ``sys.argv``.
+
+    Returns
+    -------
+    int
+        Zero after the plan is printed or written successfully.
+
+    Raises
+    ------
+    SystemExit
+        If argument parsing fails or the folder contains no supported workflow.
+    """
     from . import ImportProblem, plan_from_code
 
     parser = argparse.ArgumentParser(prog="workflow_parsers", description=__doc__.splitlines()[0])

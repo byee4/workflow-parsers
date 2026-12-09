@@ -27,6 +27,19 @@ class Collector:
         self.skipped: list[str] = []
 
     def add_step(self, name: str, keys: list[str], where: str, path: str) -> None:
+        """Record a workflow step when it has pinned software.
+
+        Parameters
+        ----------
+        name : str
+            Rule or process name used to derive the step label and title.
+        keys : list of str
+            Software keys referenced by the step. Duplicate keys are removed.
+        where : str
+            Human-readable source location used when explaining a skipped step.
+        path : str
+            Repository-relative path containing the rule or process.
+        """
         keys = list(dict.fromkeys(keys))
         if not keys:
             self.skipped.append(f"{where}: declares no pinned conda package or versioned container; "
@@ -39,6 +52,23 @@ class Collector:
         })
 
     def env(self, env_path: str, written: str) -> list[str]:
+        """Collect exactly pinned software from a conda environment file.
+
+        Missing files, invalid YAML, and unsupported dependency entries are
+        recorded in :attr:`skipped` instead of raising an error.
+
+        Parameters
+        ----------
+        env_path : str
+            Normalized repository-relative key for the environment file.
+        written : str
+            Environment reference as written in the workflow source.
+
+        Returns
+        -------
+        list of str
+            Software keys created from conda and nested pip dependencies.
+        """
         text = self.files.get(env_path)
         if text is None:
             if not written.endswith((".yml", ".yaml")):
@@ -61,6 +91,22 @@ class Collector:
         return keys
 
     def spec(self, spec: str, where: str, channel: str = "") -> list[str]:
+        """Collect one exactly pinned package specification.
+
+        Parameters
+        ----------
+        spec : str
+            Conda or pip requirement with an exact ``=`` or ``==`` version.
+        where : str
+            Human-readable source location used when explaining a skipped spec.
+        channel : str, optional
+            Fallback package channel; ``"pypi"`` selects a PyPI source URL.
+
+        Returns
+        -------
+        list of str
+            A one-item software-key list, or an empty list when the spec is not pinned.
+        """
         match = PIN.match(spec.strip())
         if not match:
             self.skipped.append(f"{spec} in {where}: version not pinned exactly; not added.")
@@ -75,6 +121,20 @@ class Collector:
         return [self.add_software(match.group("name"), match.group("version"), url)]
 
     def image(self, image: str, where: str) -> list[str]:
+        """Collect software from a version-tagged container image reference.
+
+        Parameters
+        ----------
+        image : str
+            Container reference, optionally prefixed by a URI scheme.
+        where : str
+            Human-readable source location used when explaining a skipped image.
+
+        Returns
+        -------
+        list of str
+            A one-item software-key list, or an empty list for unsupported images.
+        """
         ref = image.split("://", 1)[-1]
         name_part, _, tag = ref.rpartition(":")
         name = name_part.rsplit("/", 1)[-1]
@@ -91,6 +151,23 @@ class Collector:
         return [self.add_software(name, version, "")]
 
     def add_software(self, name: str, version: str, source_url: str) -> str:
+        """Add or enrich a software record and return its stable key.
+
+        Parameters
+        ----------
+        name : str
+            Package or container name.
+        version : str
+            Version text, normalized by :func:`clean_version`.
+        source_url : str
+            Package, project, or documentation URL; may be empty.
+
+        Returns
+        -------
+        str
+            Record key. The normalized version is appended when the name already
+            identifies a different version.
+        """
         version = clean_version(version)
         key = name
         existing = self.software.get(key)
@@ -120,14 +197,56 @@ def clean_version(version: str) -> str:
 
 
 def label_slug(name: str) -> str:
+    """Convert a display name to a lowercase hyphenated step-label fragment.
+
+    Parameters
+    ----------
+    name : str
+        Display name to normalize.
+
+    Returns
+    -------
+    str
+        Lowercase ASCII letters and digits separated by single hyphens.
+    """
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
 def line_at(text: str, offset: int) -> int:
+    """Return the one-based line number containing a character offset.
+
+    Parameters
+    ----------
+    text : str
+        Source text containing the offset.
+    offset : int
+        Zero-based character offset.
+
+    Returns
+    -------
+    int
+        One plus the number of newline characters before ``offset``.
+    """
     return text.count("\n", 0, offset) + 1
 
 
 def definition_line(text: str, keyword: str, name: str) -> int:
+    """Locate a named workflow definition in source text.
+
+    Parameters
+    ----------
+    text : str
+        Workflow source to search.
+    keyword : str
+        Regular-expression fragment preceding the definition name.
+    name : str
+        Literal rule, checkpoint, process, or workflow name.
+
+    Returns
+    -------
+    int
+        One-based line number of the definition, or zero when it is absent.
+    """
     match = re.search(rf"^\s*{keyword}\s+{re.escape(name)}\b", text, re.M)
     return line_at(text, match.start() + len(match.group(0)) - len(match.group(0).lstrip())) if match else 0
 
