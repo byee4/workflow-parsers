@@ -34,6 +34,24 @@ def paths(files: dict[str, str]) -> list[str]:
 
 
 def entry(files: dict[str, str]) -> str:
+    """Choose the Snakemake entry point from a repository file mapping.
+
+    Parameters
+    ----------
+    files : dict of str to str
+        Repository-relative paths mapped to file contents.
+
+    Returns
+    -------
+    str
+        Preferred conventional Snakefile, then a root Python Snakefile, then
+        the first sorted path recognized by :func:`paths`.
+
+    Raises
+    ------
+    IndexError
+        If ``files`` contains no recognized Snakemake path.
+    """
     found = paths(files)
     return next((p for p in ("Snakefile", "workflow/Snakefile") if p in files),
                 next((p for p in found if p.endswith(".py")), found[0]))

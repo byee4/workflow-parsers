@@ -27,14 +27,55 @@ MAX_DEPTH = 12
 
 
 def paths(files: dict[str, str]) -> list[str]:
+    """List Nextflow source paths in lexical order.
+
+    Parameters
+    ----------
+    files : dict of str to str
+        Repository-relative paths mapped to file contents.
+
+    Returns
+    -------
+    list of str
+        Sorted paths whose names end in ``.nf``.
+    """
     return sorted(p for p in files if p.endswith(".nf"))
 
 
 def entry(files: dict[str, str]) -> str:
+    """Choose the Nextflow entry point from a repository file mapping.
+
+    Parameters
+    ----------
+    files : dict of str to str
+        Repository-relative paths mapped to file contents.
+
+    Returns
+    -------
+    str
+        ``main.nf`` when present, otherwise the first sorted Nextflow path.
+
+    Raises
+    ------
+    IndexError
+        If ``files`` contains no ``.nf`` path.
+    """
     return "main.nf" if "main.nf" in files else paths(files)[0]
 
 
 def units(text: str):
+    """Yield process names and bodies from Nextflow source text.
+
+    Parameters
+    ----------
+    text : str
+        Nextflow source containing zero or more process definitions.
+
+    Yields
+    ------
+    tuple of str
+        Process name and the text enclosed by its outermost braces.
+    """
     for match in re.finditer(r"^\s*process\s+(\w+)\s*\{", text, re.M):
         depth, end = 1, match.end()
         while depth and end < len(text):
@@ -318,6 +359,18 @@ def _process_emits(text: str, name: str) -> list[str]:
 
 
 def software_from_meta(plan: dict[str, Any], files: dict[str, str]) -> None:
+    """Enrich collected software from nf-core ``meta.yml`` files.
+
+    Project URLs and descriptions are copied only when the matching software
+    record lacks a stronger value. Invalid metadata files are ignored.
+
+    Parameters
+    ----------
+    plan : dict
+        Import plan whose ``software`` records are updated in place.
+    files : dict of str to str
+        Repository-relative paths mapped to file contents.
+    """
     tools: dict[str, tuple[dict[str, Any], str]] = {}
     for path in sorted(p for p in files if p.endswith("/meta.yml")):
         try:
