@@ -31,7 +31,27 @@ MAX_PARENTS = 40
 
 
 def plan_from_code(files: dict[str, str]) -> dict[str, Any]:
-    """The import plan Snakemake or Nextflow source files state; `ImportProblem` if there are none."""
+    """Build an import plan from workflow source files.
+
+    Parameters
+    ----------
+    files : dict[str, str]
+        File contents keyed by repository-relative paths. A root
+        ``main.nf`` selects Nextflow. Otherwise Snakemake takes precedence
+        when both readers recognize files.
+
+    Returns
+    -------
+    dict[str, Any]
+        The engine, entry point, steps, software, graph and skipped items.
+        The graph includes rules and processes without pinned software.
+        Repository metadata such as the name and version starts empty.
+
+    Raises
+    ------
+    ImportProblem
+        If neither reader recognizes a workflow file.
+    """
     reader: Any = snakemake
     if "main.nf" in files:  # a root main.nf is the pipeline; Snakefiles elsewhere are helpers
         reader = nextflow

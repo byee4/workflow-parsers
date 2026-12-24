@@ -30,7 +30,26 @@ def wanted(path: str) -> bool:
 
 
 def files_from_folder(folder: str | Path) -> dict[str, str]:
-    """Repository-relative path -> text, for the files the parsers look at. Links and big files are skipped."""
+    """Read candidate workflow and environment files from a directory.
+
+    Parameters
+    ----------
+    folder : str or Path
+        Root of the workflow repository.
+
+    Returns
+    -------
+    dict[str, str]
+        POSIX paths relative to the root mapped to UTF-8 text. Invalid
+        bytes are replaced by the Unicode replacement character. The scan
+        skips symlinks, files larger than 2 MiB and paths excluded by
+        ``wanted``. An empty selection yields an empty dictionary.
+
+    Raises
+    ------
+    OSError
+        If a selected file cannot be read or its size cannot be obtained.
+    """
     root = Path(folder)
     found = {}
     for path in sorted(root.rglob("*")):
@@ -43,7 +62,20 @@ def files_from_folder(folder: str | Path) -> dict[str, str]:
 
 
 def to_document(plan: dict[str, Any]) -> dict[str, Any]:
-    """The plan as it is written to a file: with the format's name and version, and this package's."""
+    """Add the workflow plan format and parser versions to a plan.
+
+    Parameters
+    ----------
+    plan : dict[str, Any]
+        Plan returned by ``plan_from_code``. Existing values for
+        ``format``, ``format_version`` or ``parser_version`` take precedence.
+
+    Returns
+    -------
+    dict[str, Any]
+        A new top-level mapping ready for JSON serialization. Nested
+        objects are shared with the input plan.
+    """
     from . import __version__
 
     return {"format": FORMAT, "format_version": FORMAT_VERSION, "parser_version": __version__, **plan}
